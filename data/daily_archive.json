@@ -7,8 +7,8 @@
       "exit_method": "official_close",
       "risk_limit": 65,
       "count": 12,
-      "status": "selected",
-      "average_return_pct": null,
+      "status": "complete",
+      "average_return_pct": 2.313,
       "picks": [
         {
           "symbol": "TCS",
@@ -37,9 +37,9 @@
             "rvol": 10.0,
             "rsi": 2.3
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 40.439998626708984,
+          "end_price": 39.65999984741211,
+          "return_pct": -1.929
         },
         {
           "symbol": "ATEN",
@@ -68,9 +68,9 @@
             "rvol": 10.0,
             "rsi": 2.0
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 36.849998474121094,
+          "end_price": 40.220001220703125,
+          "return_pct": 9.145
         },
         {
           "symbol": "SAIC",
@@ -99,9 +99,9 @@
             "rvol": 10.0,
             "rsi": 1.0
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 164.27000427246094,
+          "end_price": 167.0500030517578,
+          "return_pct": 1.692
         },
         {
           "symbol": "BAH",
@@ -130,9 +130,9 @@
             "rvol": 10.0,
             "rsi": 0.2
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 107.8499984741211,
+          "end_price": 109.19999694824219,
+          "return_pct": 1.252
         },
         {
           "symbol": "GUD",
@@ -161,9 +161,9 @@
             "rvol": 8.9,
             "rsi": 1.4
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 12.800000190734863,
+          "end_price": 12.619999885559082,
+          "return_pct": -1.406
         },
         {
           "symbol": "WJX",
@@ -192,9 +192,9 @@
             "rvol": 4.9,
             "rsi": 4.1
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 37.150001525878906,
+          "end_price": 37.650001525878906,
+          "return_pct": 1.346
         },
         {
           "symbol": "DOCU",
@@ -223,9 +223,9 @@
             "rvol": 10.0,
             "rsi": 3.4
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 87.41000366210938,
+          "end_price": 88.76000213623047,
+          "return_pct": 1.544
         },
         {
           "symbol": "BOX",
@@ -254,9 +254,9 @@
             "rvol": 6.4,
             "rsi": 2.3
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 49.0099983215332,
+          "end_price": 49.849998474121094,
+          "return_pct": 1.714
         },
         {
           "symbol": "BIIB",
@@ -285,9 +285,9 @@
             "rvol": 6.4,
             "rsi": 1.8
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 294.5899963378906,
+          "end_price": 300.05999755859375,
+          "return_pct": 1.857
         },
         {
           "symbol": "CVLT",
@@ -316,9 +316,9 @@
             "rvol": 4.6,
             "rsi": 3.1
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 175.00999450683594,
+          "end_price": 179.64999389648438,
+          "return_pct": 2.651
         },
         {
           "symbol": "DCBO",
@@ -347,9 +347,9 @@
             "rvol": 4.2,
             "rsi": 3.1
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 49.45000076293945,
+          "end_price": 51.2599983215332,
+          "return_pct": 3.66
         },
         {
           "symbol": "BB",
@@ -378,11 +378,21 @@
             "rvol": 4.1,
             "rsi": 2.8
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 14.920000076293945,
+          "end_price": 15.850000381469727,
+          "return_pct": 6.233
         }
-      ]
+      ],
+      "benchmark": {
+        "method": "open_to_close_weighted_by_pick_market",
+        "tsx_composite_return_pct": 0.203,
+        "sp500_return_pct": 0.301,
+        "canada_picks": 5,
+        "usa_picks": 7,
+        "return_pct": 0.26
+      },
+      "vs_benchmark_pct": 2.053,
+      "completed_at": "2026-12-08T18:52:36-05:00"
     },
     {
       "date": "2026-12-05",
