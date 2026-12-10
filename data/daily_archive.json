@@ -7,8 +7,8 @@
       "exit_method": "official_close",
       "risk_limit": 65,
       "count": 12,
-      "status": "selected",
-      "average_return_pct": null,
+      "status": "complete",
+      "average_return_pct": -1.579,
       "picks": [
         {
           "symbol": "ATEN",
@@ -37,9 +37,9 @@
             "rvol": 10.0,
             "rsi": 1.3
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 37.0,
+          "end_price": 37.61000061035156,
+          "return_pct": 1.649
         },
         {
           "symbol": "BAH",
@@ -68,9 +68,9 @@
             "rvol": 10.0,
             "rsi": 0.0
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 108.91000366210938,
+          "end_price": 107.70999908447266,
+          "return_pct": -1.102
         },
         {
           "symbol": "DOCU",
@@ -99,9 +99,9 @@
             "rvol": 6.4,
             "rsi": 3.6
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 88.4000015258789,
+          "end_price": 84.31999969482422,
+          "return_pct": -4.615
         },
         {
           "symbol": "CBRL",
@@ -130,9 +130,9 @@
             "rvol": 4.2,
             "rsi": 4.5
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 71.63999938964844,
+          "end_price": 67.43000030517578,
+          "return_pct": -5.877
         },
         {
           "symbol": "OKTA",
@@ -161,9 +161,9 @@
             "rvol": 4.4,
             "rsi": 3.7
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 216.99000549316406,
+          "end_price": 208.55999755859375,
+          "return_pct": -3.885
         },
         {
           "symbol": "SAIC",
@@ -192,9 +192,9 @@
             "rvol": 5.3,
             "rsi": 2.1
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 165.8300018310547,
+          "end_price": 162.5800018310547,
+          "return_pct": -1.96
         },
         {
           "symbol": "BILL",
@@ -223,9 +223,9 @@
             "rvol": 3.7,
             "rsi": 3.2
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 61.97999954223633,
+          "end_price": 61.95000076293945,
+          "return_pct": -0.048
         },
         {
           "symbol": "REGN",
@@ -254,9 +254,9 @@
             "rvol": 5.0,
             "rsi": 1.8
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 1054.1600341796875,
+          "end_price": 1052.010009765625,
+          "return_pct": -0.204
         },
         {
           "symbol": "QLYS",
@@ -285,9 +285,9 @@
             "rvol": 2.6,
             "rsi": 4.2
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 246.86000061035156,
+          "end_price": 242.10000610351562,
+          "return_pct": -1.928
         },
         {
           "symbol": "DLTR",
@@ -316,9 +316,9 @@
             "rvol": 2.0,
             "rsi": 4.7
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 149.1300048828125,
+          "end_price": 145.83999633789062,
+          "return_pct": -2.206
         },
         {
           "symbol": "BIIB",
@@ -347,9 +347,9 @@
             "rvol": 3.1,
             "rsi": 2.9
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 298.3599853515625,
+          "end_price": 302.1499938964844,
+          "return_pct": 1.27
         },
         {
           "symbol": "AMRX",
@@ -378,11 +378,21 @@
             "rvol": 1.9,
             "rsi": 4.0
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 22.670000076293945,
+          "end_price": 22.65999984741211,
+          "return_pct": -0.044
         }
-      ]
+      ],
+      "benchmark": {
+        "method": "open_to_close_weighted_by_pick_market",
+        "tsx_composite_return_pct": 0.654,
+        "sp500_return_pct": 0.258,
+        "canada_picks": 0,
+        "usa_picks": 12,
+        "return_pct": 0.258
+      },
+      "vs_benchmark_pct": -1.837,
+      "completed_at": "2026-12-09T22:52:11-05:00"
     },
     {
       "date": "2026-12-08",
