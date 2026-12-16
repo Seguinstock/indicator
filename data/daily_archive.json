@@ -7,7 +7,7 @@
       "exit_method": "official_close",
       "risk_limit": 65,
       "count": 12,
-      "status": "selected",
+      "status": "partial",
       "average_return_pct": null,
       "picks": [
         {
@@ -37,9 +37,9 @@
             "rvol": 8.4,
             "rsi": 3.0
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 16.309999465942383,
+          "end_price": 16.56999969482422,
+          "return_pct": 1.594
         },
         {
           "symbol": "HOH",
@@ -68,9 +68,9 @@
             "rvol": 10.0,
             "rsi": 3.9
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 2.9100000858306885,
+          "end_price": 3.3299999237060547,
+          "return_pct": 14.433
         },
         {
           "symbol": "TCS",
@@ -99,9 +99,9 @@
             "rvol": 10.0,
             "rsi": 0.0
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 59.0,
+          "end_price": 59.11000061035156,
+          "return_pct": 0.186
         },
         {
           "symbol": "ALKS",
@@ -130,9 +130,9 @@
             "rvol": 9.3,
             "rsi": 3.8
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 61.0,
+          "end_price": 67.91000366210938,
+          "return_pct": 11.328
         },
         {
           "symbol": "KEL",
@@ -161,9 +161,9 @@
             "rvol": 5.1,
             "rsi": 3.9
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 13.510000228881836,
+          "end_price": 13.350000381469727,
+          "return_pct": -1.184
         },
         {
           "symbol": "DXT",
@@ -192,9 +192,9 @@
             "rvol": 7.5,
             "rsi": 4.0
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 19.770000457763672,
+          "end_price": 19.579999923706055,
+          "return_pct": -0.961
         },
         {
           "symbol": "PMZ.UN",
@@ -254,9 +254,9 @@
             "rvol": 3.6,
             "rsi": 4.3
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 126.66000366210938,
+          "end_price": 126.23999786376953,
+          "return_pct": -0.332
         },
         {
           "symbol": "QLYS",
@@ -285,9 +285,9 @@
             "rvol": 1.9,
             "rsi": 4.8
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 233.00999450683594,
+          "end_price": 224.2899932861328,
+          "return_pct": -3.742
         },
         {
           "symbol": "CJT",
@@ -316,9 +316,9 @@
             "rvol": 5.6,
             "rsi": 0.7
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 122.47000122070312,
+          "end_price": 121.11000061035156,
+          "return_pct": -1.11
         },
         {
           "symbol": "ATEN",
@@ -347,9 +347,9 @@
             "rvol": 2.9,
             "rsi": 3.2
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 39.060001373291016,
+          "end_price": 39.709999084472656,
+          "return_pct": 1.664
         },
         {
           "symbol": "FTG",
@@ -378,11 +378,21 @@
             "rvol": 1.1,
             "rsi": 5.0
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 36.33000183105469,
+          "end_price": 37.959999084472656,
+          "return_pct": 4.487
         }
-      ]
+      ],
+      "benchmark": {
+        "method": "open_to_close_weighted_by_pick_market",
+        "tsx_composite_return_pct": 0.442,
+        "sp500_return_pct": 0.643,
+        "canada_picks": 8,
+        "usa_picks": 4,
+        "return_pct": 0.509
+      },
+      "vs_benchmark_pct": null,
+      "completed_at": "2026-12-16T16:29:12-05:00"
     },
     {
       "date": "2026-12-15",
