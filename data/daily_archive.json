@@ -8,7 +8,7 @@
       "risk_limit": 65,
       "count": 12,
       "status": "complete",
-      "average_return_pct": 0.622,
+      "average_return_pct": 0.466,
       "picks": [
         {
           "symbol": "ALKS",
@@ -37,9 +37,9 @@
             "rvol": 9.3,
             "rsi": 3.8
           },
-          "start_price": 68.34500122070312,
-          "end_price": 68.56500244140625,
-          "return_pct": 0.322
+          "start_price": 68.44999694824219,
+          "end_price": 69.01000213623047,
+          "return_pct": 0.818
         },
         {
           "symbol": "DXT",
@@ -69,8 +69,8 @@
             "rsi": 4.0
           },
           "start_price": 19.75,
-          "end_price": 19.834999084472656,
-          "return_pct": 0.43
+          "end_price": 19.700000762939453,
+          "return_pct": -0.253
         },
         {
           "symbol": "DIS",
@@ -100,8 +100,8 @@
             "rsi": 4.3
           },
           "start_price": 125.75,
-          "end_price": 126.29000091552734,
-          "return_pct": 0.429
+          "end_price": 126.37000274658203,
+          "return_pct": 0.493
         },
         {
           "symbol": "QLYS",
@@ -131,8 +131,8 @@
             "rsi": 4.8
           },
           "start_price": 226.44000244140625,
-          "end_price": 228.27499389648438,
-          "return_pct": 0.81
+          "end_price": 225.8000030517578,
+          "return_pct": -0.283
         },
         {
           "symbol": "ATEN",
@@ -162,8 +162,8 @@
             "rsi": 3.2
           },
           "start_price": 40.40999984741211,
-          "end_price": 40.744998931884766,
-          "return_pct": 0.829
+          "end_price": 40.5099983215332,
+          "return_pct": 0.247
         },
         {
           "symbol": "BIIB",
@@ -193,8 +193,8 @@
             "rsi": 3.9
           },
           "start_price": 300.17999267578125,
-          "end_price": 298.6700134277344,
-          "return_pct": -0.503
+          "end_price": 296.5199890136719,
+          "return_pct": -1.219
         },
         {
           "symbol": "BAH",
@@ -224,8 +224,8 @@
             "rsi": 3.1
           },
           "start_price": 102.0,
-          "end_price": 100.94010162353516,
-          "return_pct": -1.039
+          "end_price": 102.08000183105469,
+          "return_pct": 0.078
         },
         {
           "symbol": "DRX",
@@ -255,8 +255,8 @@
             "rsi": 4.8
           },
           "start_price": 23.15999984741211,
-          "end_price": 23.530000686645508,
-          "return_pct": 1.598
+          "end_price": 23.3799991607666,
+          "return_pct": 0.95
         },
         {
           "symbol": "FTG",
@@ -286,8 +286,8 @@
             "rsi": 4.7
           },
           "start_price": 38.88999938964844,
-          "end_price": 38.869998931884766,
-          "return_pct": -0.051
+          "end_price": 39.0,
+          "return_pct": 0.283
         },
         {
           "symbol": "SN",
@@ -317,8 +317,8 @@
             "rsi": 4.6
           },
           "start_price": 244.5,
-          "end_price": 246.97500610351562,
-          "return_pct": 1.012
+          "end_price": 248.44000244140625,
+          "return_pct": 1.611
         },
         {
           "symbol": "XNCR",
@@ -348,8 +348,8 @@
             "rsi": 4.4
           },
           "start_price": 39.13999938964844,
-          "end_price": 40.18000030517578,
-          "return_pct": 2.657
+          "end_price": 40.084999084472656,
+          "return_pct": 2.414
         },
         {
           "symbol": "ANF",
@@ -379,20 +379,20 @@
             "rsi": 4.0
           },
           "start_price": 181.47000122070312,
-          "end_price": 183.22000122070312,
-          "return_pct": 0.964
+          "end_price": 182.2899932861328,
+          "return_pct": 0.452
         }
       ],
       "benchmark": {
         "method": "open_to_close_weighted_by_pick_market",
-        "tsx_composite_return_pct": 0.842,
-        "sp500_return_pct": 1.766,
+        "tsx_composite_return_pct": 0.684,
+        "sp500_return_pct": 2.0,
         "canada_picks": 3,
         "usa_picks": 9,
-        "return_pct": 1.535
+        "return_pct": 1.671
       },
-      "vs_benchmark_pct": -0.913,
-      "completed_at": "2026-12-17T13:10:48-05:00"
+      "vs_benchmark_pct": -1.205,
+      "completed_at": "2026-12-17T23:30:53-05:00"
     },
     {
       "date": "2026-12-16",
