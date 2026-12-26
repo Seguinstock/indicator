@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T11:01:41.538080+00:00",
-  "scored_at": "2026-12-25T11:01:41.538080+00:00",
+  "updated": "2026-12-26T10:30:33.978097+00:00",
+  "scored_at": "2026-12-26T10:30:33.978097+00:00",
   "universe": 3007,
   "analyzed": 2933,
   "errors": 0,
@@ -6897,7 +6897,7 @@
       "country": "CA",
       "price": 0.36,
       "rsi": 64.5,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.07,
       "support": 0.22,
       "support_distance_pct": 38.9,
@@ -6906,8 +6906,8 @@
       "macd_momentum": -0.6,
       "trend": 0.0,
       "volatility_pct": 105.1,
-      "timing_v14": 9.9,
-      "buy_timing": 9.9,
+      "timing_v14": 4.9,
+      "buy_timing": 4.9,
       "potential_components": {
         "relative_strength_20": 40.0,
         "return_60": 25.0,
@@ -7392,7 +7392,7 @@
       "country": "CA",
       "price": 0.44,
       "rsi": 66.1,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.81,
       "support": 0.32,
       "support_distance_pct": 27.3,
@@ -7401,8 +7401,8 @@
       "macd_momentum": 34.6,
       "trend": 2.0,
       "volatility_pct": 89.0,
-      "timing_v14": 12.5,
-      "buy_timing": 12.5,
+      "timing_v14": 17.5,
+      "buy_timing": 17.5,
       "potential_components": {
         "relative_strength_20": 40.0,
         "return_60": 12.5,
@@ -7780,7 +7780,7 @@
           "prerevenue_regime": false
         }
       },
-      "name": null
+      "name": "Fortinet, Inc."
     },
     {
       "symbol": "LQDA",
@@ -13400,7 +13400,7 @@
           "atr": 23.483,
           "support20": 672.88,
           "resistance60": 797.55,
-          "high52": 926.266,
+          "high52": 926.265,
           "extension_atr": 1.6,
           "pullback20_pct": -1.73,
           "gap3_max_pct": 1.28
@@ -21640,7 +21640,7 @@
           "prerevenue_regime": false
         }
       },
-      "name": "Mobility Global, Inc."
+      "name": "Mobility Global Inc."
     },
     {
       "symbol": "LYV",
@@ -25303,7 +25303,7 @@
           "prerevenue_regime": true
         }
       },
-      "name": "ALEX METALS CORP"
+      "name": "Alex Metals Corp."
     },
     {
       "symbol": "SBAC",
@@ -34906,7 +34906,7 @@
           "prerevenue_regime": true
         }
       },
-      "name": "GREEN CANADA URANIUM CORP"
+      "name": "Green Canada Uranium Corp."
     },
     {
       "symbol": "GHRT",
@@ -34914,7 +34914,7 @@
       "country": "CA",
       "price": 0.73,
       "rsi": 66.0,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.0,
       "support": 0.54,
       "support_distance_pct": 26.0,
@@ -34923,8 +34923,8 @@
       "macd_momentum": 21.7,
       "trend": -1.0,
       "volatility_pct": 81.3,
-      "timing_v14": 6.1,
-      "buy_timing": 6.1,
+      "timing_v14": 10.3,
+      "buy_timing": 10.3,
       "potential_components": {
         "relative_strength_20": 40.0,
         "return_60": 9.0,
@@ -35896,7 +35896,7 @@
           "prerevenue_regime": false
         }
       },
-      "name": null
+      "name": "Viavi Solutions Inc."
     },
     {
       "symbol": "MDP",
@@ -40359,7 +40359,7 @@
       "country": "CA",
       "price": 4.56,
       "rsi": 59.2,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": 4.2,
       "support_distance_pct": 7.9,
@@ -40368,8 +40368,8 @@
       "macd_momentum": 7.7,
       "trend": 2.0,
       "volatility_pct": 30.9,
-      "timing_v14": 15.0,
-      "buy_timing": 15.0,
+      "timing_v14": 10.0,
+      "buy_timing": 10.0,
       "potential_components": {
         "relative_strength_20": 14.7,
         "return_60": 12.4,
@@ -42432,7 +42432,7 @@
       "country": "CA",
       "price": 0.04,
       "rsi": 59.8,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.0,
       "support": 0.01,
       "support_distance_pct": 57.1,
@@ -42441,8 +42441,8 @@
       "macd_momentum": 45.6,
       "trend": -1.0,
       "volatility_pct": 170.7,
-      "timing_v14": 10.0,
-      "buy_timing": 10.0,
+      "timing_v14": 14.2,
+      "buy_timing": 14.2,
       "potential_components": {
         "relative_strength_20": 40.0,
         "return_60": 4.2,
@@ -42820,7 +42820,7 @@
           "prerevenue_regime": false
         }
       },
-      "name": null
+      "name": "Domino's Pizza, Inc."
     },
     {
       "symbol": "TMO",
@@ -44107,7 +44107,7 @@
           "prerevenue_regime": false
         }
       },
-      "name": null
+      "name": "Sherritt International Corporation"
     },
     {
       "symbol": "VLO",
@@ -45798,7 +45798,7 @@
       "country": "CA",
       "price": 0.03,
       "rsi": 51.9,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": 0.02,
       "support_distance_pct": 33.3,
@@ -45807,8 +45807,8 @@
       "macd_momentum": -3.2,
       "trend": -1.0,
       "volatility_pct": 180.2,
-      "timing_v14": 19.4,
-      "buy_timing": 19.4,
+      "timing_v14": 15.2,
+      "buy_timing": 15.2,
       "potential_components": {
         "relative_strength_20": 40.0,
         "return_60": 4.2,
@@ -45897,7 +45897,7 @@
       "country": "CA",
       "price": 0.55,
       "rsi": 57.6,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.02,
       "support": 0.54,
       "support_distance_pct": 1.8,
@@ -45906,8 +45906,8 @@
       "macd_momentum": -2.5,
       "trend": 0.0,
       "volatility_pct": 71.5,
-      "timing_v14": 22.0,
-      "buy_timing": 22.0,
+      "timing_v14": 17.0,
+      "buy_timing": 17.0,
       "potential_components": {
         "relative_strength_20": 32.3,
         "return_60": 2.7,
@@ -48859,7 +48859,7 @@
           "prerevenue_regime": false
         }
       },
-      "name": null
+      "name": "American Water Works Company, Inc."
     },
     {
       "symbol": "TAL",
@@ -50156,10 +50156,10 @@
       "rsi": 58.8,
       "delta_rsi": 3.6,
       "rvol": 0.22,
-      "support": 20.34,
-      "support_distance_pct": 8.6,
+      "support": 20.33,
+      "support_distance_pct": 8.7,
       "support_score": 2.0,
-      "support_strength": 97.7,
+      "support_strength": 97.6,
       "macd_momentum": 23.4,
       "trend": 2.0,
       "volatility_pct": 22.8,
@@ -51279,7 +51279,7 @@
       "timing_confidence": "A",
       "risk": 64.6,
       "risk_confidence": "A",
-      "health": 84.5,
+      "health": 71.5,
       "health_confidence": "A",
       "filter_components": {
         "timing": {
@@ -51298,7 +51298,7 @@
           "history": -3
         },
         "health": {
-          "solvency": 13.0,
+          "solvency": 0,
           "balance_liquidity": 1.7,
           "cashflow": 9.0,
           "profitability": 2.1,
@@ -51325,7 +51325,7 @@
         },
         "health": {
           "cash": 17581000.0,
-          "debt": 6236000.0,
+          "debt": null,
           "equity": 36260000.0,
           "assets": 78298000.0,
           "ebitda": 2872000.0,
@@ -53613,7 +53613,7 @@
       "country": "CA",
       "price": 0.04,
       "rsi": 58.7,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.0,
       "support": 0.03,
       "support_distance_pct": 25.0,
@@ -53622,8 +53622,8 @@
       "macd_momentum": 32.0,
       "trend": -1.0,
       "volatility_pct": 149.0,
-      "timing_v14": 8.8,
-      "buy_timing": 8.8,
+      "timing_v14": 13.1,
+      "buy_timing": 13.1,
       "potential_components": {
         "relative_strength_20": 40.0,
         "return_60": 0.0,
@@ -57474,7 +57474,7 @@
       "country": "CA",
       "price": 0.09,
       "rsi": 62.2,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": 0.06,
       "support_distance_pct": 29.4,
@@ -57483,8 +57483,8 @@
       "macd_momentum": 3.3,
       "trend": -1.0,
       "volatility_pct": 140.0,
-      "timing_v14": 8.8,
-      "buy_timing": 8.8,
+      "timing_v14": 4.5,
+      "buy_timing": 4.5,
       "potential_components": {
         "relative_strength_20": 40.0,
         "return_60": 0.0,
@@ -61013,7 +61013,7 @@
           "gap3_max_pct": 12.86
         },
         "risk": {
-          "downside_vol_pct": 31.8,
+          "downside_vol_pct": 31.7,
           "max_drawdown_pct": 33.2,
           "median_dollar_volume_60": 8648,
           "bad_gap_p02_pct": 8.0,
@@ -61832,10 +61832,10 @@
       "rsi": 59.6,
       "delta_rsi": 2.5,
       "rvol": 0.27,
-      "support": 15.79,
-      "support_distance_pct": 2.5,
+      "support": 15.77,
+      "support_distance_pct": 2.6,
       "support_score": 9.0,
-      "support_strength": 104.1,
+      "support_strength": 104.0,
       "macd_momentum": 16.7,
       "trend": 2.0,
       "volatility_pct": 15.8,
@@ -63014,15 +63014,15 @@
       "rsi": 63.3,
       "delta_rsi": 4.3,
       "rvol": 0.66,
-      "support": 23.82,
-      "support_distance_pct": 2.9,
-      "support_score": 9.0,
-      "support_strength": 95.7,
+      "support": 23.56,
+      "support_distance_pct": 4.0,
+      "support_score": 5.0,
+      "support_strength": 102.6,
       "macd_momentum": 51.4,
       "trend": 2.0,
       "volatility_pct": 10.3,
-      "timing_v14": 22.1,
-      "buy_timing": 22.1,
+      "timing_v14": 18.1,
+      "buy_timing": 18.1,
       "potential_components": {
         "relative_strength_20": 7.8,
         "return_60": 12.3,
@@ -65685,7 +65685,7 @@
       "country": "CA",
       "price": 0.22,
       "rsi": 59.5,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 1.94,
       "support": 0.21,
       "support_distance_pct": 4.5,
@@ -65694,8 +65694,8 @@
       "macd_momentum": 59.3,
       "trend": -1.0,
       "volatility_pct": 92.6,
-      "timing_v14": 32.4,
-      "buy_timing": 32.4,
+      "timing_v14": 36.7,
+      "buy_timing": 36.7,
       "potential_components": {
         "relative_strength_20": 23.1,
         "return_60": 4.2,
@@ -65784,7 +65784,7 @@
       "country": "CA",
       "price": 0.12,
       "rsi": 77.6,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": 0.09,
       "support_distance_pct": 24.0,
@@ -65793,8 +65793,8 @@
       "macd_momentum": 37.3,
       "trend": -1.0,
       "volatility_pct": 104.3,
-      "timing_v14": 11.7,
-      "buy_timing": 11.7,
+      "timing_v14": 7.4,
+      "buy_timing": 7.4,
       "potential_components": {
         "relative_strength_20": 40.0,
         "return_60": 1.0,
@@ -67170,7 +67170,7 @@
       "country": "CA",
       "price": 0.29,
       "rsi": 51.4,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.85,
       "support": 0.26,
       "support_distance_pct": 10.3,
@@ -67179,8 +67179,8 @@
       "macd_momentum": 3.7,
       "trend": 2.0,
       "volatility_pct": 131.5,
-      "timing_v14": 22.6,
-      "buy_timing": 22.6,
+      "timing_v14": 27.6,
+      "buy_timing": 27.6,
       "potential_components": {
         "relative_strength_20": 17.9,
         "return_60": 0.0,
@@ -70338,7 +70338,7 @@
       "country": "CA",
       "price": 0.39,
       "rsi": 45.9,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.19,
       "support": 0.36,
       "support_distance_pct": 7.7,
@@ -70347,8 +70347,8 @@
       "macd_momentum": -16.2,
       "trend": -2.0,
       "volatility_pct": 103.2,
-      "timing_v14": 19.2,
-      "buy_timing": 19.2,
+      "timing_v14": 22.7,
+      "buy_timing": 22.7,
       "potential_components": {
         "relative_strength_20": 40.0,
         "return_60": 0.0,
@@ -72607,7 +72607,7 @@
           "prerevenue_regime": false
         }
       },
-      "name": null
+      "name": "U.S. Physical Therapy, Inc."
     },
     {
       "symbol": "ENS",
@@ -73399,7 +73399,7 @@
           "prerevenue_regime": true
         }
       },
-      "name": null
+      "name": "Definity Financial Corporation"
     },
     {
       "symbol": "IGM",
@@ -76567,7 +76567,7 @@
           "prerevenue_regime": true
         }
       },
-      "name": null
+      "name": "Gemdale Gold Inc."
     },
     {
       "symbol": "MMM",
@@ -78722,7 +78722,7 @@
           "gap3_max_pct": 2.33
         },
         "risk": {
-          "downside_vol_pct": 34.8,
+          "downside_vol_pct": 34.9,
           "max_drawdown_pct": 28.8,
           "median_dollar_volume_60": 30264,
           "bad_gap_p02_pct": 4.0,
@@ -80026,7 +80026,7 @@
           "prerevenue_regime": true
         }
       },
-      "name": null
+      "name": "Russell Investments Real Assets ETF"
     },
     {
       "symbol": "KG",
@@ -81816,7 +81816,7 @@
       "country": "CA",
       "price": 1.19,
       "rsi": 55.2,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 1.47,
       "support": 1.15,
       "support_distance_pct": 3.6,
@@ -81825,8 +81825,8 @@
       "macd_momentum": 20.6,
       "trend": 0.5,
       "volatility_pct": 42.0,
-      "timing_v14": 36.7,
-      "buy_timing": 36.7,
+      "timing_v14": 41.7,
+      "buy_timing": 41.7,
       "potential_components": {
         "relative_strength_20": 6.5,
         "return_60": 8.6,
@@ -83468,7 +83468,7 @@
           "atr": 5.491,
           "support20": 253.83,
           "resistance60": 282.396,
-          "high52": 372.858,
+          "high52": 372.859,
           "extension_atr": 1.52,
           "pullback20_pct": -0.81,
           "gap3_max_pct": 0.84
@@ -87055,7 +87055,7 @@
           "prerevenue_regime": false
         }
       },
-      "name": null
+      "name": "Pilgrim's Pride Corporation"
     },
     {
       "symbol": "MPT",
@@ -87857,10 +87857,10 @@
       "rsi": 58.5,
       "delta_rsi": 2.1,
       "rvol": 0.38,
-      "support": 175.97,
-      "support_distance_pct": 4.6,
+      "support": 177.02,
+      "support_distance_pct": 4.0,
       "support_score": 5.0,
-      "support_strength": 101.9,
+      "support_strength": 102.4,
       "macd_momentum": 19.3,
       "trend": 0.0,
       "volatility_pct": 19.7,
@@ -89439,7 +89439,7 @@
       "country": "CA",
       "price": 0.04,
       "rsi": 59.3,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.17,
       "support": 0.03,
       "support_distance_pct": 37.5,
@@ -89448,8 +89448,8 @@
       "macd_momentum": 62.7,
       "trend": -2.0,
       "volatility_pct": 109.4,
-      "timing_v14": 12.9,
-      "buy_timing": 12.9,
+      "timing_v14": 9.4,
+      "buy_timing": 9.4,
       "potential_components": {
         "relative_strength_20": 31.7,
         "return_60": 0.0,
@@ -94389,7 +94389,7 @@
       "country": "CA",
       "price": 1.3,
       "rsi": 52.9,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": 1.18,
       "support_distance_pct": 9.2,
@@ -94398,8 +94398,8 @@
       "macd_momentum": 18.3,
       "trend": 2.0,
       "volatility_pct": 136.8,
-      "timing_v14": 20.4,
-      "buy_timing": 20.4,
+      "timing_v14": 15.4,
+      "buy_timing": 15.4,
       "potential_components": {
         "relative_strength_20": 11.1,
         "return_60": 0.0,
@@ -99921,7 +99921,7 @@
       "country": "CA",
       "price": 17.79,
       "rsi": 56.8,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.0,
       "support": 17.64,
       "support_distance_pct": 0.9,
@@ -99930,8 +99930,8 @@
       "macd_momentum": -16.6,
       "trend": 2.0,
       "volatility_pct": 2.6,
-      "timing_v14": 19.9,
-      "buy_timing": 19.9,
+      "timing_v14": 24.9,
+      "buy_timing": 24.9,
       "potential_components": {
         "relative_strength_20": 3.7,
         "return_60": 4.9,
@@ -105059,15 +105059,15 @@
       "rsi": 52.6,
       "delta_rsi": 1.3,
       "rvol": 0.16,
-      "support": 167.14,
-      "support_distance_pct": 5.4,
-      "support_score": 5.0,
-      "support_strength": 101.2,
+      "support": 170.2,
+      "support_distance_pct": 3.7,
+      "support_score": 9.0,
+      "support_strength": 103.0,
       "macd_momentum": 39.8,
       "trend": 2.0,
       "volatility_pct": 21.4,
-      "timing_v14": 30.6,
-      "buy_timing": 30.6,
+      "timing_v14": 34.6,
+      "buy_timing": 34.6,
       "potential_components": {
         "relative_strength_20": 0.5,
         "return_60": 8.2,
@@ -116735,15 +116735,15 @@
       "rsi": 52.2,
       "delta_rsi": 1.7,
       "rvol": 0.33,
-      "support": 157.65,
-      "support_distance_pct": 1.6,
-      "support_score": 10.0,
-      "support_strength": 83.8,
+      "support": 156.38,
+      "support_distance_pct": 2.4,
+      "support_score": 9.0,
+      "support_strength": 83.0,
       "macd_momentum": 34.1,
       "trend": 1.0,
       "volatility_pct": 28.0,
-      "timing_v14": 36.8,
-      "buy_timing": 36.8,
+      "timing_v14": 35.7,
+      "buy_timing": 35.7,
       "potential_components": {
         "relative_strength_20": 5.7,
         "return_60": 3.4,
@@ -117104,7 +117104,7 @@
           "gap3_max_pct": 0.88
         },
         "risk": {
-          "downside_vol_pct": 18.5,
+          "downside_vol_pct": 18.4,
           "max_drawdown_pct": 18.5,
           "median_dollar_volume_60": 20775352,
           "bad_gap_p02_pct": 2.5,
@@ -127110,7 +127110,7 @@
       "country": "CA",
       "price": 0.34,
       "rsi": 51.0,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.08,
       "support": 0.31,
       "support_distance_pct": 8.8,
@@ -127119,8 +127119,8 @@
       "macd_momentum": 11.4,
       "trend": -2.0,
       "volatility_pct": 101.6,
-      "timing_v14": 14.9,
-      "buy_timing": 14.9,
+      "timing_v14": 18.4,
+      "buy_timing": 18.4,
       "potential_components": {
         "relative_strength_20": 22.4,
         "return_60": 0.0,
@@ -128397,7 +128397,7 @@
       "country": "CA",
       "price": 0.4,
       "rsi": 29.6,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": null,
       "support": null,
       "support_distance_pct": null,
@@ -128406,8 +128406,8 @@
       "macd_momentum": 12.0,
       "trend": 1.0,
       "volatility_pct": 54.6,
-      "timing_v14": 56.2,
-      "buy_timing": 56.2,
+      "timing_v14": 61.4,
+      "buy_timing": 61.4,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 6.3,
@@ -128787,7 +128787,7 @@
       "country": "CA",
       "price": 0.06,
       "rsi": 50.3,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.64,
       "support": 0.05,
       "support_distance_pct": 23.1,
@@ -128796,8 +128796,8 @@
       "macd_momentum": -13.7,
       "trend": -1.0,
       "volatility_pct": 115.2,
-      "timing_v14": 14.3,
-      "buy_timing": 14.3,
+      "timing_v14": 18.6,
+      "buy_timing": 18.6,
       "potential_components": {
         "relative_strength_20": 19.8,
         "return_60": 0.0,
@@ -130532,7 +130532,7 @@
           "atr": 9.081,
           "support20": 298.27,
           "resistance60": 342.81,
-          "high52": 379.182,
+          "high52": 379.181,
           "extension_atr": -0.12,
           "pullback20_pct": -6.09,
           "gap3_max_pct": 1.14
@@ -130753,7 +130753,7 @@
           "prerevenue_regime": false
         }
       },
-      "name": null
+      "name": "Etsy, Inc."
     },
     {
       "symbol": "KTB",
@@ -130860,7 +130860,7 @@
       "country": "CA",
       "price": 2.38,
       "rsi": 45.5,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.25,
       "support": 2.32,
       "support_distance_pct": 2.5,
@@ -130869,8 +130869,8 @@
       "macd_momentum": 5.9,
       "trend": -0.5,
       "volatility_pct": 66.6,
-      "timing_v14": 37.4,
-      "buy_timing": 37.4,
+      "timing_v14": 32.9,
+      "buy_timing": 32.9,
       "potential_components": {
         "relative_strength_20": 17.5,
         "return_60": 0.0,
@@ -135802,7 +135802,7 @@
           "prerevenue_regime": false
         }
       },
-      "name": null
+      "name": "Lundin Mining Corporation"
     },
     {
       "symbol": "APA",
@@ -136208,10 +136208,10 @@
       "rsi": 46.4,
       "delta_rsi": 0.0,
       "rvol": 0.0,
-      "support": 10.17,
-      "support_distance_pct": 1.1,
+      "support": 10.15,
+      "support_distance_pct": 1.3,
       "support_score": 10.0,
-      "support_strength": 71.7,
+      "support_strength": 71.5,
       "macd_momentum": -45.8,
       "trend": 1.0,
       "volatility_pct": 10.1,
@@ -137790,7 +137790,7 @@
       "country": "CA",
       "price": 0.63,
       "rsi": 47.5,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.25,
       "support": 0.55,
       "support_distance_pct": 12.7,
@@ -137799,8 +137799,8 @@
       "macd_momentum": 22.9,
       "trend": -2.0,
       "volatility_pct": 46.9,
-      "timing_v14": 14.3,
-      "buy_timing": 14.3,
+      "timing_v14": 17.8,
+      "buy_timing": 17.8,
       "potential_components": {
         "relative_strength_20": 20.3,
         "return_60": 0.0,
@@ -139964,10 +139964,10 @@
       "rsi": 41.9,
       "delta_rsi": 0.0,
       "rvol": 0.27,
-      "support": 34.92,
-      "support_distance_pct": 2.6,
+      "support": 34.95,
+      "support_distance_pct": 2.5,
       "support_score": 9.0,
-      "support_strength": 81.1,
+      "support_strength": 81.2,
       "macd_momentum": 9.0,
       "trend": 1.0,
       "volatility_pct": 16.4,
@@ -143316,7 +143316,7 @@
       "country": "CA",
       "price": 0.06,
       "rsi": 43.0,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.11,
       "support": 0.06,
       "support_distance_pct": 7.7,
@@ -143325,8 +143325,8 @@
       "macd_momentum": -7.5,
       "trend": -2.0,
       "volatility_pct": 91.4,
-      "timing_v14": 19.8,
-      "buy_timing": 19.8,
+      "timing_v14": 23.3,
+      "buy_timing": 23.3,
       "potential_components": {
         "relative_strength_20": 19.8,
         "return_60": 0.0,
@@ -144207,7 +144207,7 @@
       "country": "CA",
       "price": 14.56,
       "rsi": 50.1,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": 14.35,
       "support_distance_pct": 1.5,
@@ -144216,8 +144216,8 @@
       "macd_momentum": 5.5,
       "trend": 0.0,
       "volatility_pct": 19.3,
-      "timing_v14": 33.8,
-      "buy_timing": 33.8,
+      "timing_v14": 28.8,
+      "buy_timing": 28.8,
       "potential_components": {
         "relative_strength_20": 5.3,
         "return_60": 2.6,
@@ -145692,7 +145692,7 @@
       "country": "CA",
       "price": 4.62,
       "rsi": 55.8,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.0,
       "support": 4.53,
       "support_distance_pct": 1.9,
@@ -145701,8 +145701,8 @@
       "macd_momentum": -19.2,
       "trend": -1.0,
       "volatility_pct": 23.8,
-      "timing_v14": 15.0,
-      "buy_timing": 15.0,
+      "timing_v14": 19.3,
+      "buy_timing": 19.3,
       "potential_components": {
         "relative_strength_20": 8.4,
         "return_60": 6.0,
@@ -145981,7 +145981,7 @@
           "prerevenue_regime": true
         }
       },
-      "name": null
+      "name": "Capitan Investment Ltd."
     },
     {
       "symbol": "BX",
@@ -146577,7 +146577,7 @@
       "country": "CA",
       "price": 0.28,
       "rsi": 39.3,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 2.94,
       "support": 0.27,
       "support_distance_pct": 3.6,
@@ -146586,8 +146586,8 @@
       "macd_momentum": 7.5,
       "trend": 0.0,
       "volatility_pct": 77.5,
-      "timing_v14": 44.1,
-      "buy_timing": 44.1,
+      "timing_v14": 49.1,
+      "buy_timing": 49.1,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -150531,7 +150531,7 @@
       "country": "CA",
       "price": 0.06,
       "rsi": 68.8,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": null,
       "support": null,
       "support_distance_pct": null,
@@ -150540,8 +150540,8 @@
       "macd_momentum": 6.4,
       "trend": 0.0,
       "volatility_pct": 55.6,
-      "timing_v14": 5.6,
-      "buy_timing": 5.6,
+      "timing_v14": 10.6,
+      "buy_timing": 10.6,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 4.2,
@@ -156651,7 +156651,7 @@
       "country": "CA",
       "price": 0.16,
       "rsi": 42.2,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.73,
       "support": 0.14,
       "support_distance_pct": 12.9,
@@ -156660,8 +156660,8 @@
       "macd_momentum": -6.4,
       "trend": 1.0,
       "volatility_pct": 75.8,
-      "timing_v14": 40.6,
-      "buy_timing": 40.6,
+      "timing_v14": 35.3,
+      "buy_timing": 35.3,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -160209,7 +160209,7 @@
       "country": "CA",
       "price": 0.52,
       "rsi": 50.3,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": 0.43,
       "support_distance_pct": 17.3,
@@ -160218,8 +160218,8 @@
       "macd_momentum": 22.5,
       "trend": 0.0,
       "volatility_pct": 112.9,
-      "timing_v14": 25.5,
-      "buy_timing": 25.5,
+      "timing_v14": 20.5,
+      "buy_timing": 20.5,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 4.2,
@@ -160710,7 +160710,7 @@
       "support_distance_pct": null,
       "support_score": null,
       "support_strength": null,
-      "macd_momentum": 6.4,
+      "macd_momentum": 6.3,
       "trend": 0.0,
       "volatility_pct": 0.0,
       "timing_v14": 10.6,
@@ -162363,7 +162363,7 @@
       "country": "CA",
       "price": 0.28,
       "rsi": 46.2,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.48,
       "support": 0.24,
       "support_distance_pct": 12.7,
@@ -162372,8 +162372,8 @@
       "macd_momentum": 10.7,
       "trend": -2.0,
       "volatility_pct": 99.6,
-      "timing_v14": 23.2,
-      "buy_timing": 23.2,
+      "timing_v14": 19.7,
+      "buy_timing": 19.7,
       "potential_components": {
         "relative_strength_20": 14.6,
         "return_60": 0.0,
@@ -165319,7 +165319,7 @@
           "prerevenue_regime": false
         }
       },
-      "name": null
+      "name": "Permian Resources Corporation"
     },
     {
       "symbol": "AKR",
@@ -168786,7 +168786,7 @@
       "country": "CA",
       "price": 0.04,
       "rsi": 45.7,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 4.94,
       "support": null,
       "support_distance_pct": null,
@@ -168795,8 +168795,8 @@
       "macd_momentum": -32.9,
       "trend": -2.0,
       "volatility_pct": 169.9,
-      "timing_v14": 22.2,
-      "buy_timing": 22.2,
+      "timing_v14": 25.7,
+      "buy_timing": 25.7,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -170952,7 +170952,7 @@
       "country": "CA",
       "price": 0.02,
       "rsi": 43.6,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 11.38,
       "support": 0.01,
       "support_distance_pct": 50.0,
@@ -170961,8 +170961,8 @@
       "macd_momentum": 4.1,
       "trend": -2.0,
       "volatility_pct": 199.5,
-      "timing_v14": 24.8,
-      "buy_timing": 24.8,
+      "timing_v14": 28.3,
+      "buy_timing": 28.3,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -172332,7 +172332,7 @@
       "country": "CA",
       "price": 0.24,
       "rsi": 48.6,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.44,
       "support": null,
       "support_distance_pct": null,
@@ -172341,8 +172341,8 @@
       "macd_momentum": 5.8,
       "trend": -2.0,
       "volatility_pct": 87.5,
-      "timing_v14": 13.1,
-      "buy_timing": 13.1,
+      "timing_v14": 16.6,
+      "buy_timing": 16.6,
       "potential_components": {
         "relative_strength_20": 11.8,
         "return_60": 0.0,
@@ -172629,7 +172629,7 @@
       "country": "CA",
       "price": 0.48,
       "rsi": 48.1,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.0,
       "support": 0.43,
       "support_distance_pct": 10.4,
@@ -172638,8 +172638,8 @@
       "macd_momentum": 30.8,
       "trend": -2.0,
       "volatility_pct": 87.6,
-      "timing_v14": 14.9,
-      "buy_timing": 14.9,
+      "timing_v14": 18.4,
+      "buy_timing": 18.4,
       "potential_components": {
         "relative_strength_20": 11.8,
         "return_60": 0.0,
@@ -173710,7 +173710,7 @@
           "prerevenue_regime": true
         }
       },
-      "name": "Sprott Physical Copper Trust"
+      "name": "Sprott Physical Copper Trust Ord"
     },
     {
       "symbol": "URB",
@@ -174896,10 +174896,10 @@
       "rsi": 51.0,
       "delta_rsi": -3.1,
       "rvol": 0.16,
-      "support": 17.43,
+      "support": 17.42,
       "support_distance_pct": 1.1,
       "support_score": 10.0,
-      "support_strength": 104.5,
+      "support_strength": 104.4,
       "macd_momentum": -28.4,
       "trend": -1.0,
       "volatility_pct": 5.3,
@@ -177270,7 +177270,7 @@
       "country": "CA",
       "price": 0.44,
       "rsi": 51.3,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.2,
       "support": 0.43,
       "support_distance_pct": 2.3,
@@ -177279,8 +177279,8 @@
       "macd_momentum": 33.2,
       "trend": 0.0,
       "volatility_pct": 43.4,
-      "timing_v14": 33.5,
-      "buy_timing": 33.5,
+      "timing_v14": 28.5,
+      "buy_timing": 28.5,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -177559,7 +177559,7 @@
           "prerevenue_regime": true
         }
       },
-      "name": null
+      "name": "GSP Resource Corp."
     },
     {
       "symbol": "IRI",
@@ -178528,7 +178528,7 @@
         "risk": {
           "downside_vol_pct": 29.2,
           "max_drawdown_pct": 30.7,
-          "median_dollar_volume_60": 96558446,
+          "median_dollar_volume_60": 96558451,
           "bad_gap_p02_pct": 3.5,
           "downside_beta": 1.13
         },
@@ -178983,7 +178983,7 @@
       "timing_confidence": "A",
       "risk": 55.0,
       "risk_confidence": "A",
-      "health": 52.3,
+      "health": 50,
       "health_confidence": "C",
       "filter_components": {
         "timing": {
@@ -179007,7 +179007,7 @@
           "cashflow": 0,
           "profitability": 0,
           "stability": 0,
-          "structural": 2.3
+          "structural": 0
         }
       },
       "filter_raw": {
@@ -179028,17 +179028,17 @@
           "downside_beta": 0.67
         },
         "health": {
-          "cash": 975514.0,
+          "cash": null,
           "debt": null,
-          "equity": 20931392.0,
-          "assets": 57493642.0,
+          "equity": null,
+          "assets": null,
           "ebitda": null,
           "revenue": null,
           "free_cash_flow": null,
           "prerevenue_regime": true
         }
       },
-      "name": null
+      "name": "Brompton Energy Split Corp Class A"
     },
     {
       "symbol": "DE",
@@ -179046,7 +179046,7 @@
       "country": "CA",
       "price": 7.1,
       "rsi": 27.4,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 1.05,
       "support": null,
       "support_distance_pct": null,
@@ -179055,8 +179055,8 @@
       "macd_momentum": -41.8,
       "trend": 0.0,
       "volatility_pct": 25.3,
-      "timing_v14": 56.1,
-      "buy_timing": 56.1,
+      "timing_v14": 61.1,
+      "buy_timing": 61.1,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -180228,7 +180228,7 @@
       "country": "CA",
       "price": 0.57,
       "rsi": 47.7,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.26,
       "support": 0.5,
       "support_distance_pct": 12.3,
@@ -180237,8 +180237,8 @@
       "macd_momentum": 29.8,
       "trend": -2.0,
       "volatility_pct": 71.6,
-      "timing_v14": 18.3,
-      "buy_timing": 18.3,
+      "timing_v14": 14.8,
+      "buy_timing": 14.8,
       "potential_components": {
         "relative_strength_20": 10.4,
         "return_60": 0.0,
@@ -182974,7 +182974,7 @@
           "prerevenue_regime": true
         }
       },
-      "name": null
+      "name": "Bread Financial Holdings, Inc."
     },
     {
       "symbol": "ESI",
@@ -185811,7 +185811,7 @@
       "country": "CA",
       "price": 0.04,
       "rsi": 49.2,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.01,
       "support": 0.03,
       "support_distance_pct": 25.0,
@@ -185820,8 +185820,8 @@
       "macd_momentum": -1.1,
       "trend": -1.0,
       "volatility_pct": 165.4,
-      "timing_v14": 15.4,
-      "buy_timing": 15.4,
+      "timing_v14": 19.6,
+      "buy_timing": 19.6,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 4.2,
@@ -186890,15 +186890,15 @@
       "rsi": 31.6,
       "delta_rsi": -2.7,
       "rvol": 0.9,
-      "support": 7.09,
-      "support_distance_pct": 24.4,
-      "support_score": 0.0,
-      "support_strength": 20.5,
+      "support": 8.7,
+      "support_distance_pct": 7.2,
+      "support_score": 2.0,
+      "support_strength": 24.6,
       "macd_momentum": 14.4,
       "trend": 0.0,
       "volatility_pct": 40.1,
-      "timing_v14": 51.4,
-      "buy_timing": 51.4,
+      "timing_v14": 53.4,
+      "buy_timing": 53.4,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -192234,7 +192234,7 @@
       "country": "CA",
       "price": 1.68,
       "rsi": 45.7,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.45,
       "support": 1.55,
       "support_distance_pct": 7.7,
@@ -192243,8 +192243,8 @@
       "macd_momentum": 25.1,
       "trend": -2.0,
       "volatility_pct": 45.7,
-      "timing_v14": 22.1,
-      "buy_timing": 22.1,
+      "timing_v14": 25.6,
+      "buy_timing": 25.6,
       "potential_components": {
         "relative_strength_20": 9.2,
         "return_60": 0.0,
@@ -194503,7 +194503,7 @@
           "prerevenue_regime": false
         }
       },
-      "name": "Evolution PowerX Corp."
+      "name": "Enterprise Group, Inc."
     },
     {
       "symbol": "BLU",
@@ -195303,7 +195303,7 @@
       "country": "CA",
       "price": 0.03,
       "rsi": 40.2,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 2.21,
       "support": 0.03,
       "support_distance_pct": 16.7,
@@ -195312,8 +195312,8 @@
       "macd_momentum": 13.4,
       "trend": -2.0,
       "volatility_pct": 132.0,
-      "timing_v14": 36.1,
-      "buy_timing": 36.1,
+      "timing_v14": 32.6,
+      "buy_timing": 32.6,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -195996,7 +195996,7 @@
       "country": "CA",
       "price": 0.75,
       "rsi": 40.1,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.0,
       "support": 0.5,
       "support_distance_pct": 33.3,
@@ -196005,8 +196005,8 @@
       "macd_momentum": 39.2,
       "trend": 0.0,
       "volatility_pct": 160.1,
-      "timing_v14": 34.2,
-      "buy_timing": 34.2,
+      "timing_v14": 39.2,
+      "buy_timing": 39.2,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -196194,7 +196194,7 @@
       "country": "CA",
       "price": 0.01,
       "rsi": 46.1,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 1.81,
       "support": null,
       "support_distance_pct": null,
@@ -196203,8 +196203,8 @@
       "macd_momentum": 39.0,
       "trend": -2.0,
       "volatility_pct": 147.1,
-      "timing_v14": 39.1,
-      "buy_timing": 39.1,
+      "timing_v14": 35.6,
+      "buy_timing": 35.6,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -196483,7 +196483,7 @@
           "prerevenue_regime": true
         }
       },
-      "name": null
+      "name": "Nouveau Monde Graphite Inc."
     },
     {
       "symbol": "CCMI",
@@ -197283,7 +197283,7 @@
       "country": "CA",
       "price": 0.12,
       "rsi": 39.0,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 7.56,
       "support": 0.1,
       "support_distance_pct": 16.7,
@@ -197292,8 +197292,8 @@
       "macd_momentum": 11.5,
       "trend": -2.0,
       "volatility_pct": 108.9,
-      "timing_v14": 27.6,
-      "buy_timing": 27.6,
+      "timing_v14": 31.1,
+      "buy_timing": 31.1,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -198644,7 +198644,7 @@
           "gap3_max_pct": 0.99
         },
         "risk": {
-          "downside_vol_pct": 11.1,
+          "downside_vol_pct": 11.0,
           "max_drawdown_pct": 21.0,
           "median_dollar_volume_60": 101530304,
           "bad_gap_p02_pct": 1.2,
@@ -199101,7 +199101,7 @@
       "timing_confidence": "A",
       "risk": 25.8,
       "risk_confidence": "A",
-      "health": 53.0,
+      "health": 44.0,
       "health_confidence": "A",
       "filter_components": {
         "timing": {
@@ -199122,7 +199122,7 @@
         "health": {
           "solvency": -13.0,
           "balance_liquidity": -2.7,
-          "cashflow": 9.0,
+          "cashflow": 0,
           "profitability": -0.7,
           "stability": 5.0,
           "structural": 5.5
@@ -199152,7 +199152,7 @@
           "assets": 13053214000.0,
           "ebitda": 285207000.0,
           "revenue": 419058000.0,
-          "free_cash_flow": 152729000.0,
+          "free_cash_flow": null,
           "prerevenue_regime": false
         }
       },
@@ -199263,7 +199263,7 @@
       "country": "CA",
       "price": 0.42,
       "rsi": 46.1,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.37,
       "support": 0.39,
       "support_distance_pct": 7.1,
@@ -199272,8 +199272,8 @@
       "macd_momentum": -10.3,
       "trend": -2.0,
       "volatility_pct": 78.6,
-      "timing_v14": 23.1,
-      "buy_timing": 23.1,
+      "timing_v14": 19.6,
+      "buy_timing": 19.6,
       "potential_components": {
         "relative_strength_20": 8.0,
         "return_60": 0.0,
@@ -200253,7 +200253,7 @@
       "country": "CA",
       "price": 0.29,
       "rsi": 62.7,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.44,
       "support": 0.24,
       "support_distance_pct": 17.2,
@@ -200262,8 +200262,8 @@
       "macd_momentum": 5.7,
       "trend": -1.0,
       "volatility_pct": 51.6,
-      "timing_v14": 4.7,
-      "buy_timing": 4.7,
+      "timing_v14": 9.0,
+      "buy_timing": 9.0,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 4.2,
@@ -201334,7 +201334,7 @@
           "prerevenue_regime": true
         }
       },
-      "name": null
+      "name": "Cathay General Bancorp"
     },
     {
       "symbol": "CFFN",
@@ -205882,7 +205882,7 @@
           "prerevenue_regime": false
         }
       },
-      "name": null
+      "name": "New Zealand Energy Corp."
     },
     {
       "symbol": "NXLV",
@@ -206682,7 +206682,7 @@
       "country": "CA",
       "price": 0.04,
       "rsi": 47.0,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": 0.03,
       "support_distance_pct": 25.0,
@@ -206691,8 +206691,8 @@
       "macd_momentum": -4.5,
       "trend": -2.0,
       "volatility_pct": 160.5,
-      "timing_v14": 15.9,
-      "buy_timing": 15.9,
+      "timing_v14": 12.4,
+      "buy_timing": 12.4,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 4.2,
@@ -206781,7 +206781,7 @@
       "country": "CA",
       "price": 0.02,
       "rsi": 43.6,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": null,
       "support_distance_pct": null,
@@ -206790,8 +206790,8 @@
       "macd_momentum": -3.6,
       "trend": -0.5,
       "volatility_pct": 264.9,
-      "timing_v14": 28.5,
-      "buy_timing": 28.5,
+      "timing_v14": 24.0,
+      "buy_timing": 24.0,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -207072,7 +207072,7 @@
       "country": "CA",
       "price": 1.07,
       "rsi": 39.5,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.23,
       "support": 0.97,
       "support_distance_pct": 9.3,
@@ -207081,8 +207081,8 @@
       "macd_momentum": 19.1,
       "trend": -2.0,
       "volatility_pct": 69.5,
-      "timing_v14": 23.9,
-      "buy_timing": 23.9,
+      "timing_v14": 27.4,
+      "buy_timing": 27.4,
       "potential_components": {
         "relative_strength_20": 8.9,
         "return_60": 0.0,
@@ -207864,7 +207864,7 @@
       "country": "CA",
       "price": 0.19,
       "rsi": 45.3,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.93,
       "support": 0.18,
       "support_distance_pct": 5.3,
@@ -207873,8 +207873,8 @@
       "macd_momentum": 16.8,
       "trend": -0.5,
       "volatility_pct": 70.7,
-      "timing_v14": 38.4,
-      "buy_timing": 38.4,
+      "timing_v14": 33.9,
+      "buy_timing": 33.9,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -209145,7 +209145,7 @@
       "country": "CA",
       "price": 0.04,
       "rsi": 43.7,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 1.19,
       "support": 0.03,
       "support_distance_pct": 14.3,
@@ -209154,8 +209154,8 @@
       "macd_momentum": 24.6,
       "trend": -2.0,
       "volatility_pct": 107.9,
-      "timing_v14": 26.2,
-      "buy_timing": 26.2,
+      "timing_v14": 29.7,
+      "buy_timing": 29.7,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -210624,7 +210624,7 @@
       "country": "CA",
       "price": 0.01,
       "rsi": 51.4,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": 0.0,
       "support_distance_pct": 50.0,
@@ -210633,8 +210633,8 @@
       "macd_momentum": 14.4,
       "trend": -1.0,
       "volatility_pct": 273.8,
-      "timing_v14": 20.9,
-      "buy_timing": 20.9,
+      "timing_v14": 16.7,
+      "buy_timing": 16.7,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -211155,7 +211155,7 @@
       "timing_confidence": "A",
       "risk": 84.5,
       "risk_confidence": "A",
-      "health": 68.1,
+      "health": 73.1,
       "health_confidence": "A",
       "filter_components": {
         "timing": {
@@ -211176,7 +211176,7 @@
         "health": {
           "solvency": 0.0,
           "balance_liquidity": 9.0,
-          "cashflow": 2.1,
+          "cashflow": 7.1,
           "profitability": 0,
           "stability": 0,
           "structural": 7.0
@@ -211206,7 +211206,7 @@
           "assets": 11533388.0,
           "ebitda": null,
           "revenue": null,
-          "free_cash_flow": -1289538.0,
+          "free_cash_flow": -892713.0,
           "prerevenue_regime": true
         }
       },
@@ -211713,7 +211713,7 @@
       "country": "CA",
       "price": 0.5,
       "rsi": 65.4,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": null,
       "support": 0.49,
       "support_distance_pct": 1.0,
@@ -211722,8 +211722,8 @@
       "macd_momentum": 5.0,
       "trend": -1.0,
       "volatility_pct": 77.0,
-      "timing_v14": 9.8,
-      "buy_timing": 9.8,
+      "timing_v14": 14.0,
+      "buy_timing": 14.0,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -211806,7 +211806,7 @@
       "country": "CA",
       "price": 0.11,
       "rsi": 50.0,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.0,
       "support": 0.1,
       "support_distance_pct": 4.5,
@@ -211815,8 +211815,8 @@
       "macd_momentum": 6.4,
       "trend": -1.0,
       "volatility_pct": 81.7,
-      "timing_v14": 20.3,
-      "buy_timing": 20.3,
+      "timing_v14": 24.5,
+      "buy_timing": 24.5,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -212869,7 +212869,7 @@
           "prerevenue_regime": false
         }
       },
-      "name": null
+      "name": "StoneX Group Inc."
     },
     {
       "symbol": "TOL",
@@ -212968,7 +212968,7 @@
           "prerevenue_regime": false
         }
       },
-      "name": null
+      "name": "Toll Brothers, Inc."
     },
     {
       "symbol": "EPAC",
@@ -213075,7 +213075,7 @@
       "country": "CA",
       "price": 0.07,
       "rsi": 57.1,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": 0.06,
       "support_distance_pct": 7.1,
@@ -213084,8 +213084,8 @@
       "macd_momentum": 35.2,
       "trend": -2.0,
       "volatility_pct": 112.2,
-      "timing_v14": 12.4,
-      "buy_timing": 12.4,
+      "timing_v14": 8.9,
+      "buy_timing": 8.9,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -216344,10 +216344,10 @@
       "rsi": 41.3,
       "delta_rsi": -8.1,
       "rvol": 0.0,
-      "support": 15.43,
-      "support_distance_pct": 0.9,
+      "support": 15.49,
+      "support_distance_pct": 0.5,
       "support_score": 10.0,
-      "support_strength": 96.6,
+      "support_strength": 89.0,
       "macd_momentum": -35.9,
       "trend": -2.0,
       "volatility_pct": 11.6,
@@ -218421,7 +218421,7 @@
       "country": "CA",
       "price": 0.01,
       "rsi": 51.2,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.09,
       "support": null,
       "support_distance_pct": null,
@@ -218430,8 +218430,8 @@
       "macd_momentum": 24.0,
       "trend": -2.0,
       "volatility_pct": 205.8,
-      "timing_v14": 14.4,
-      "buy_timing": 14.4,
+      "timing_v14": 17.9,
+      "buy_timing": 17.9,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -219609,7 +219609,7 @@
       "country": "CA",
       "price": 0.14,
       "rsi": 50.1,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": 0.11,
       "support_distance_pct": 21.4,
@@ -219618,8 +219618,8 @@
       "macd_momentum": -9.4,
       "trend": -2.0,
       "volatility_pct": 117.1,
-      "timing_v14": 15.6,
-      "buy_timing": 15.6,
+      "timing_v14": 12.1,
+      "buy_timing": 12.1,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -220684,7 +220684,7 @@
           "prerevenue_regime": true
         }
       },
-      "name": null
+      "name": "Argentum Silver Corp."
     },
     {
       "symbol": "GGAU",
@@ -222276,7 +222276,7 @@
       "country": "CA",
       "price": 0.7,
       "rsi": 45.7,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.68,
       "support": 0.68,
       "support_distance_pct": 2.9,
@@ -222285,8 +222285,8 @@
       "macd_momentum": 14.4,
       "trend": -2.0,
       "volatility_pct": 70.9,
-      "timing_v14": 26.2,
-      "buy_timing": 26.2,
+      "timing_v14": 29.7,
+      "buy_timing": 29.7,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -222969,7 +222969,7 @@
       "country": "CA",
       "price": 0.07,
       "rsi": 47.7,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": 0.06,
       "support_distance_pct": 14.3,
@@ -222978,8 +222978,8 @@
       "macd_momentum": 25.8,
       "trend": -2.0,
       "volatility_pct": 149.2,
-      "timing_v14": 18.0,
-      "buy_timing": 18.0,
+      "timing_v14": 14.5,
+      "buy_timing": 14.5,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -223959,7 +223959,7 @@
       "country": "CA",
       "price": 0.06,
       "rsi": 46.9,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": 0.05,
       "support_distance_pct": 16.7,
@@ -223968,8 +223968,8 @@
       "macd_momentum": 30.4,
       "trend": -2.0,
       "volatility_pct": 163.6,
-      "timing_v14": 24.5,
-      "buy_timing": 24.5,
+      "timing_v14": 21.0,
+      "buy_timing": 21.0,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -224850,7 +224850,7 @@
       "country": "CA",
       "price": 0.09,
       "rsi": 46.1,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.3,
       "support": 0.08,
       "support_distance_pct": 11.1,
@@ -224859,8 +224859,8 @@
       "macd_momentum": -22.8,
       "trend": -2.0,
       "volatility_pct": 88.5,
-      "timing_v14": 17.3,
-      "buy_timing": 17.3,
+      "timing_v14": 20.8,
+      "buy_timing": 20.8,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -226236,7 +226236,7 @@
       "country": "CA",
       "price": 0.07,
       "rsi": 45.4,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.13,
       "support": 0.06,
       "support_distance_pct": 14.3,
@@ -226245,8 +226245,8 @@
       "macd_momentum": -2.7,
       "trend": -2.0,
       "volatility_pct": 88.7,
-      "timing_v14": 22.2,
-      "buy_timing": 22.2,
+      "timing_v14": 18.7,
+      "buy_timing": 18.7,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -226929,7 +226929,7 @@
       "country": "CA",
       "price": 0.4,
       "rsi": 48.4,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.92,
       "support": 0.33,
       "support_distance_pct": 17.5,
@@ -226938,8 +226938,8 @@
       "macd_momentum": 5.9,
       "trend": -2.0,
       "volatility_pct": 66.8,
-      "timing_v14": 19.5,
-      "buy_timing": 19.5,
+      "timing_v14": 16.0,
+      "buy_timing": 16.0,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -227119,7 +227119,7 @@
           "prerevenue_regime": false
         }
       },
-      "name": null
+      "name": "IBC Advanced Alloys Corp."
     },
     {
       "symbol": "CRM",
@@ -227228,8 +227228,8 @@
       "rsi": 29.6,
       "delta_rsi": -0.2,
       "rvol": 0.28,
-      "support": 173.72,
-      "support_distance_pct": 1.9,
+      "support": 173.88,
+      "support_distance_pct": 1.8,
       "support_score": 10.0,
       "support_strength": 104.7,
       "macd_momentum": 35.5,
@@ -229101,7 +229101,7 @@
       "country": "CA",
       "price": 0.07,
       "rsi": 44.3,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.0,
       "support": 0.06,
       "support_distance_pct": 14.3,
@@ -229110,8 +229110,8 @@
       "macd_momentum": 2.6,
       "trend": -2.0,
       "volatility_pct": 109.9,
-      "timing_v14": 19.1,
-      "buy_timing": 19.1,
+      "timing_v14": 22.6,
+      "buy_timing": 22.6,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -229786,7 +229786,7 @@
           "prerevenue_regime": true
         }
       },
-      "name": null
+      "name": "New Age Metals Inc."
     },
     {
       "symbol": "MGY",
@@ -230772,7 +230772,7 @@
       "country": "CA",
       "price": 11.65,
       "rsi": 43.4,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.27,
       "support": 10.27,
       "support_distance_pct": 11.8,
@@ -230781,8 +230781,8 @@
       "macd_momentum": 16.0,
       "trend": -2.0,
       "volatility_pct": 64.5,
-      "timing_v14": 23.5,
-      "buy_timing": 23.5,
+      "timing_v14": 20.0,
+      "buy_timing": 20.0,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -231564,7 +231564,7 @@
       "country": "CA",
       "price": 0.01,
       "rsi": 42.9,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.0,
       "support": null,
       "support_distance_pct": null,
@@ -231573,8 +231573,8 @@
       "macd_momentum": 4.4,
       "trend": -2.0,
       "volatility_pct": 290.1,
-      "timing_v14": 21.5,
-      "buy_timing": 21.5,
+      "timing_v14": 25.0,
+      "buy_timing": 25.0,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -234435,7 +234435,7 @@
       "country": "CA",
       "price": 0.02,
       "rsi": 39.9,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": null,
       "support_distance_pct": null,
@@ -234444,8 +234444,8 @@
       "macd_momentum": -6.2,
       "trend": -2.0,
       "volatility_pct": 151.9,
-      "timing_v14": 24.3,
-      "buy_timing": 24.3,
+      "timing_v14": 20.8,
+      "buy_timing": 20.8,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -234663,7 +234663,7 @@
       "timing_confidence": "A",
       "risk": 59.2,
       "risk_confidence": "A",
-      "health": 44.2,
+      "health": 44.5,
       "health_confidence": "B",
       "filter_components": {
         "timing": {
@@ -234684,9 +234684,9 @@
         "health": {
           "solvency": 0,
           "balance_liquidity": 0,
-          "cashflow": 4.1,
+          "cashflow": 4.4,
           "profitability": -7.0,
-          "stability": 4.0,
+          "stability": 4.2,
           "structural": -7.0
         }
       },
@@ -234713,7 +234713,7 @@
           "equity": -112402000.0,
           "assets": 406842000.0,
           "ebitda": null,
-          "revenue": 113389000.0,
+          "revenue": 110118000.0,
           "free_cash_flow": 8627000.0,
           "prerevenue_regime": false
         }
@@ -236013,7 +236013,7 @@
       "country": "CA",
       "price": 0.11,
       "rsi": 40.1,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.98,
       "support": 0.1,
       "support_distance_pct": 9.1,
@@ -236022,8 +236022,8 @@
       "macd_momentum": 16.6,
       "trend": -2.0,
       "volatility_pct": 103.9,
-      "timing_v14": 30.1,
-      "buy_timing": 30.1,
+      "timing_v14": 26.6,
+      "buy_timing": 26.6,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -236607,7 +236607,7 @@
       "country": "CA",
       "price": 0.07,
       "rsi": 37.8,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": null,
       "support_distance_pct": null,
@@ -236616,8 +236616,8 @@
       "macd_momentum": 10.8,
       "trend": -2.0,
       "volatility_pct": 165.0,
-      "timing_v14": 25.5,
-      "buy_timing": 25.5,
+      "timing_v14": 22.0,
+      "buy_timing": 22.0,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -239070,7 +239070,7 @@
       "country": "CA",
       "price": 0.02,
       "rsi": 27.5,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": null,
       "support_distance_pct": null,
@@ -239079,8 +239079,8 @@
       "macd_momentum": -22.4,
       "trend": -2.0,
       "volatility_pct": 94.5,
-      "timing_v14": 38.5,
-      "buy_timing": 38.5,
+      "timing_v14": 35.0,
+      "buy_timing": 35.0,
       "potential_components": {
         "relative_strength_20": 3.1,
         "return_60": 0.0,
@@ -241788,7 +241788,7 @@
       "country": "CA",
       "price": 0.22,
       "rsi": 48.4,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.04,
       "support": 0.22,
       "support_distance_pct": 4.4,
@@ -241797,8 +241797,8 @@
       "macd_momentum": 19.9,
       "trend": -2.0,
       "volatility_pct": 86.3,
-      "timing_v14": 21.1,
-      "buy_timing": 21.1,
+      "timing_v14": 17.6,
+      "buy_timing": 17.6,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -244164,7 +244164,7 @@
       "country": "CA",
       "price": 0.16,
       "rsi": 41.8,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.77,
       "support": null,
       "support_distance_pct": null,
@@ -244173,8 +244173,8 @@
       "macd_momentum": 52.0,
       "trend": -2.0,
       "volatility_pct": 90.9,
-      "timing_v14": 31.2,
-      "buy_timing": 31.2,
+      "timing_v14": 27.7,
+      "buy_timing": 27.7,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -245542,7 +245542,7 @@
           "prerevenue_regime": false
         }
       },
-      "name": null
+      "name": "Crescent Energy Company"
     },
     {
       "symbol": "ERD",
@@ -247035,7 +247035,7 @@
       "country": "CA",
       "price": 6.12,
       "rsi": 45.7,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.27,
       "support": 5.75,
       "support_distance_pct": 6.0,
@@ -247044,8 +247044,8 @@
       "macd_momentum": 28.4,
       "trend": -2.0,
       "volatility_pct": 51.5,
-      "timing_v14": 22.3,
-      "buy_timing": 22.3,
+      "timing_v14": 25.8,
+      "buy_timing": 25.8,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -249807,7 +249807,7 @@
       "country": "CA",
       "price": 0.05,
       "rsi": 44.9,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": null,
       "support_distance_pct": null,
@@ -249816,8 +249816,8 @@
       "macd_momentum": 2.7,
       "trend": -2.0,
       "volatility_pct": 117.1,
-      "timing_v14": 22.6,
-      "buy_timing": 22.6,
+      "timing_v14": 19.1,
+      "buy_timing": 19.1,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -252084,7 +252084,7 @@
       "country": "CA",
       "price": 1.18,
       "rsi": 43.7,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.56,
       "support": 1.12,
       "support_distance_pct": 5.1,
@@ -252093,8 +252093,8 @@
       "macd_momentum": -0.2,
       "trend": -2.0,
       "volatility_pct": 69.7,
-      "timing_v14": 22.4,
-      "buy_timing": 22.4,
+      "timing_v14": 25.9,
+      "buy_timing": 25.9,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -254064,7 +254064,7 @@
       "country": "CA",
       "price": 0.26,
       "rsi": 43.4,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.49,
       "support": 0.21,
       "support_distance_pct": 19.2,
@@ -254073,8 +254073,8 @@
       "macd_momentum": -6.8,
       "trend": -2.0,
       "volatility_pct": 101.0,
-      "timing_v14": 21.9,
-      "buy_timing": 21.9,
+      "timing_v14": 18.4,
+      "buy_timing": 18.4,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -254361,7 +254361,7 @@
       "country": "CA",
       "price": 0.04,
       "rsi": 43.5,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.06,
       "support": 0.04,
       "support_distance_pct": 12.5,
@@ -254370,8 +254370,8 @@
       "macd_momentum": 24.0,
       "trend": -2.0,
       "volatility_pct": 147.5,
-      "timing_v14": 20.6,
-      "buy_timing": 20.6,
+      "timing_v14": 24.1,
+      "buy_timing": 24.1,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -255351,7 +255351,7 @@
       "country": "CA",
       "price": 0.28,
       "rsi": 42.9,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.18,
       "support": null,
       "support_distance_pct": null,
@@ -255360,8 +255360,8 @@
       "macd_momentum": 10.5,
       "trend": -2.0,
       "volatility_pct": 92.3,
-      "timing_v14": 21.9,
-      "buy_timing": 21.9,
+      "timing_v14": 25.4,
+      "buy_timing": 25.4,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -256737,7 +256737,7 @@
       "country": "CA",
       "price": 0.6,
       "rsi": 42.7,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.13,
       "support": 0.5,
       "support_distance_pct": 16.7,
@@ -256746,8 +256746,8 @@
       "macd_momentum": 27.6,
       "trend": -2.0,
       "volatility_pct": 97.0,
-      "timing_v14": 26.6,
-      "buy_timing": 26.6,
+      "timing_v14": 23.1,
+      "buy_timing": 23.1,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -256836,7 +256836,7 @@
       "country": "CA",
       "price": 0.03,
       "rsi": 27.4,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.81,
       "support": null,
       "support_distance_pct": null,
@@ -256845,8 +256845,8 @@
       "macd_momentum": 13.4,
       "trend": -2.0,
       "volatility_pct": 161.4,
-      "timing_v14": 43.8,
-      "buy_timing": 43.8,
+      "timing_v14": 40.3,
+      "buy_timing": 40.3,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -256935,7 +256935,7 @@
       "country": "US",
       "price": 9.48,
       "rsi": 42.0,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.21,
       "support": 9.06,
       "support_distance_pct": 4.4,
@@ -256944,8 +256944,8 @@
       "macd_momentum": 35.5,
       "trend": -2.0,
       "volatility_pct": 28.4,
-      "timing_v14": 30.7,
-      "buy_timing": 30.7,
+      "timing_v14": 27.2,
+      "buy_timing": 27.2,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -260301,7 +260301,7 @@
       "country": "CA",
       "price": 0.72,
       "rsi": 41.3,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": 0.64,
       "support_distance_pct": 11.1,
@@ -260310,8 +260310,8 @@
       "macd_momentum": -19.2,
       "trend": -2.0,
       "volatility_pct": 61.8,
-      "timing_v14": 23.4,
-      "buy_timing": 23.4,
+      "timing_v14": 19.9,
+      "buy_timing": 19.9,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -263568,7 +263568,7 @@
       "country": "CA",
       "price": 0.09,
       "rsi": 40.4,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.0,
       "support": null,
       "support_distance_pct": null,
@@ -263577,8 +263577,8 @@
       "macd_momentum": 21.3,
       "trend": -2.0,
       "volatility_pct": 85.7,
-      "timing_v14": 22.7,
-      "buy_timing": 22.7,
+      "timing_v14": 26.2,
+      "buy_timing": 26.2,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -265152,7 +265152,7 @@
       "country": "CA",
       "price": 0.09,
       "rsi": 39.8,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": null,
       "support_distance_pct": null,
@@ -265161,8 +265161,8 @@
       "macd_momentum": 31.7,
       "trend": -2.0,
       "volatility_pct": 89.8,
-      "timing_v14": 26.9,
-      "buy_timing": 26.9,
+      "timing_v14": 23.4,
+      "buy_timing": 23.4,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -265441,7 +265441,7 @@
           "prerevenue_regime": true
         }
       },
-      "name": null
+      "name": "Geiger Energy Corporation"
     },
     {
       "symbol": "KGC",
@@ -266241,7 +266241,7 @@
       "country": "CA",
       "price": 0.22,
       "rsi": 39.5,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.06,
       "support": null,
       "support_distance_pct": null,
@@ -266250,8 +266250,8 @@
       "macd_momentum": 5.4,
       "trend": -2.0,
       "volatility_pct": 94.9,
-      "timing_v14": 21.6,
-      "buy_timing": 21.6,
+      "timing_v14": 25.1,
+      "buy_timing": 25.1,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -267429,7 +267429,7 @@
       "country": "CA",
       "price": 1.15,
       "rsi": 38.9,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.13,
       "support": 1.09,
       "support_distance_pct": 5.2,
@@ -267438,8 +267438,8 @@
       "macd_momentum": 23.4,
       "trend": -2.0,
       "volatility_pct": 64.0,
-      "timing_v14": 26.3,
-      "buy_timing": 26.3,
+      "timing_v14": 29.8,
+      "buy_timing": 29.8,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -267924,7 +267924,7 @@
       "country": "CA",
       "price": 0.09,
       "rsi": 39.2,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.0,
       "support": 0.08,
       "support_distance_pct": 5.9,
@@ -267933,8 +267933,8 @@
       "macd_momentum": -5.2,
       "trend": -2.0,
       "volatility_pct": 92.3,
-      "timing_v14": 24.3,
-      "buy_timing": 24.3,
+      "timing_v14": 27.8,
+      "buy_timing": 27.8,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -271587,7 +271587,7 @@
       "country": "CA",
       "price": 0.08,
       "rsi": 37.6,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.22,
       "support": 0.06,
       "support_distance_pct": 25.0,
@@ -271596,8 +271596,8 @@
       "macd_momentum": 27.8,
       "trend": -2.0,
       "volatility_pct": 73.8,
-      "timing_v14": 23.2,
-      "buy_timing": 23.2,
+      "timing_v14": 26.7,
+      "buy_timing": 26.7,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -272973,7 +272973,7 @@
       "country": "CA",
       "price": 0.0,
       "rsi": 37.5,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": 0.0,
       "support_distance_pct": 80.0,
@@ -272982,8 +272982,8 @@
       "macd_momentum": -26.7,
       "trend": -2.0,
       "volatility_pct": 274.0,
-      "timing_v14": 22.8,
-      "buy_timing": 22.8,
+      "timing_v14": 19.3,
+      "buy_timing": 19.3,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -273270,7 +273270,7 @@
       "country": "CA",
       "price": 0.25,
       "rsi": 37.0,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": 0.21,
       "support_distance_pct": 16.0,
@@ -273279,8 +273279,8 @@
       "macd_momentum": -7.1,
       "trend": -2.0,
       "volatility_pct": 81.3,
-      "timing_v14": 24.2,
-      "buy_timing": 24.2,
+      "timing_v14": 20.7,
+      "buy_timing": 20.7,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -274953,7 +274953,7 @@
       "country": "CA",
       "price": 0.05,
       "rsi": 36.5,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.0,
       "support": 0.04,
       "support_distance_pct": 11.1,
@@ -274962,8 +274962,8 @@
       "macd_momentum": 16.0,
       "trend": -2.0,
       "volatility_pct": 136.6,
-      "timing_v14": 27.7,
-      "buy_timing": 27.7,
+      "timing_v14": 31.2,
+      "buy_timing": 31.2,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -282279,7 +282279,7 @@
       "country": "CA",
       "price": 55.0,
       "rsi": 16.7,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.0,
       "support": null,
       "support_distance_pct": null,
@@ -282288,8 +282288,8 @@
       "macd_momentum": 14.4,
       "trend": -2.0,
       "volatility_pct": 27.6,
-      "timing_v14": 43.0,
-      "buy_timing": 43.0,
+      "timing_v14": 46.5,
+      "buy_timing": 46.5,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -285138,7 +285138,7 @@
       "country": "CA",
       "price": 0.0,
       "rsi": 24.9,
-      "delta_rsi": 0.0,
+      "delta_rsi": -0.0,
       "rvol": 0.0,
       "support": null,
       "support_distance_pct": null,
@@ -285147,8 +285147,8 @@
       "macd_momentum": 10.3,
       "trend": -2.0,
       "volatility_pct": 218.5,
-      "timing_v14": 42.4,
-      "buy_timing": 42.4,
+      "timing_v14": 38.9,
+      "buy_timing": 38.9,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -288076,7 +288076,7 @@
           "prerevenue_regime": true
         }
       },
-      "name": null
+      "name": "Graphene Manufacturing Group Ltd"
     },
     {
       "symbol": "GCOM",
@@ -288381,7 +288381,7 @@
       "country": "CA",
       "price": 0.14,
       "rsi": 35.6,
-      "delta_rsi": -0.0,
+      "delta_rsi": 0.0,
       "rvol": 0.0,
       "support": null,
       "support_distance_pct": null,
@@ -288390,8 +288390,8 @@
       "macd_momentum": 16.1,
       "trend": -2.0,
       "volatility_pct": 167.3,
-      "timing_v14": 27.7,
-      "buy_timing": 27.7,
+      "timing_v14": 31.2,
+      "buy_timing": 31.2,
       "potential_components": {
         "relative_strength_20": 0.0,
         "return_60": 0.0,
@@ -288670,7 +288670,7 @@
           "prerevenue_regime": true
         }
       },
-      "name": null
+      "name": "International Metals Mining Corp."
     },
     {
       "symbol": "JEC",
@@ -290509,92 +290509,92 @@
       "name": "Okta Inc (Class A)"
     },
     {
-      "symbol": "HBM",
+      "symbol": "MDA",
       "market": "XTSE",
       "country": "CA",
-      "price": 26.71,
-      "rsi": 46.3,
-      "delta_rsi": -1.0,
-      "rvol": 0.17,
-      "support": 25.11,
-      "support_distance_pct": 6.0,
-      "support_score": 5.0,
-      "support_strength": 68.6,
-      "macd_momentum": 4.5,
-      "trend": -2.0,
-      "volatility_pct": 64.2,
-      "timing_v14": 22.7,
-      "buy_timing": 22.7,
+      "price": 46.33,
+      "rsi": 58.4,
+      "delta_rsi": -3.1,
+      "rvol": 0.43,
+      "support": 41.08,
+      "support_distance_pct": 11.3,
+      "support_score": 0.0,
+      "support_strength": 88.5,
+      "macd_momentum": -15.1,
+      "trend": 0.5,
+      "volatility_pct": 62.1,
+      "timing_v14": 2.7,
+      "buy_timing": 2.7,
       "potential_components": {
-        "relative_strength_20": 16.8,
-        "return_60": 0.0,
-        "trend": 0.0,
+        "relative_strength_20": 33.0,
+        "return_60": 12.4,
+        "trend": 13.0,
         "rvol": 0.0,
-        "rsi": 2.3
+        "rsi": 4.9
       },
-      "potential_score": 19.2,
+      "potential_score": 63.3,
       "filters": {},
       "passed": true,
       "score": 50.0,
-      "return_20_pct": 6.88,
-      "return_60_pct": -29.76,
-      "relative_strength_20_pct": 3.42,
-      "timing": 69.0,
+      "return_20_pct": 14.93,
+      "return_60_pct": 9.92,
+      "relative_strength_20_pct": 11.48,
+      "timing": 45.9,
       "timing_confidence": "A",
-      "risk": 59.5,
+      "risk": 58.1,
       "risk_confidence": "A",
-      "health": 75.3,
+      "health": 88.6,
       "health_confidence": "A",
       "filter_components": {
         "timing": {
-          "location": 4.5,
-          "extension": 6.8,
-          "structure": 10.0,
-          "confirmation": -2.0,
-          "immediate": -0.2
+          "location": -9.4,
+          "extension": 2.1,
+          "structure": 8.6,
+          "confirmation": -5.4,
+          "immediate": -0.0
         },
         "risk": {
-          "downside_vol": 8.4,
-          "drawdown": 6.7,
-          "liquidity": -9.1,
-          "gaps_history": 2.4,
-          "market_sensitivity": 4.0,
+          "downside_vol": 9.9,
+          "drawdown": 8.6,
+          "liquidity": -8.2,
+          "gaps_history": 0.3,
+          "market_sensitivity": 0.5,
           "history": -3
         },
         "health": {
-          "solvency": 11.9,
+          "solvency": 13.0,
           "balance_liquidity": 8.1,
-          "cashflow": -3.0,
-          "profitability": 0.9,
-          "stability": 0.6,
-          "structural": 6.8
+          "cashflow": 8.0,
+          "profitability": -0.9,
+          "stability": 4.4,
+          "structural": 6.0
         }
       },
       "filter_raw": {
         "timing": {
-          "atr": 0.988,
-          "support20": 25.11,
-          "resistance60": 39.315,
-          "high52": 44.44,
-          "extension_atr": -0.26,
-          "pullback20_pct": -7.51,
-          "gap3_max_pct": 2.31
+          "atr": 1.93,
+          "support20": 39.92,
+          "resistance60": 48.55,
+          "high52": 67.9,
+          "extension_atr": 0.95,
+          "pullback20_pct": -4.57,
+          "gap3_max_pct": 1.74
         },
         "risk": {
-          "downside_vol_pct": 41.1,
-          "max_drawdown_pct": 47.4,
-          "median_dollar_volume_60": 64869642,
-          "bad_gap_p02_pct": 5.4,
-          "downside_beta": 1.93
+          "downside_vol_pct": 44.7,
+          "max_drawdown_pct": 53.8,
+          "median_dollar_volume_60": 43991579,
+          "bad_gap_p02_pct": 3.3,
+          "downside_beta": 1.1
         },
         "health": {
-          "cash": 788700000.0,
-          "debt": 890200000.0,
-          "equity": 4949600000.0,
-          "assets": 8360900000.0,
-          "ebitda": 397600000.0,
-          "revenue": 765900000.0,
-          "free_cash_flow": -2600000.0,
+          "cash": 2153800000.0,
+          "debt": 959400000.0,
+          "equity": 3050000000.0,
+          "assets": 5543400000.0,
+          "ebitda": 97100000.0,
+          "revenue": 498100000.0,
+          "free_cash_flow": 59200000.0,
           "prerevenue_regime": false
         }
       },
@@ -290603,25 +290603,25 @@
         "reason": "PROTECTION DU GAIN",
         "ready": false,
         "sessions": 58,
-        "entry_price": 35.4371,
+        "entry_price": 43.1983,
         "entry_date": "2026-10-05",
-        "return_pct": -24.63,
-        "peak_gain_pct": 10.94,
-        "drawdown_from_peak_pct": -32.06,
+        "return_pct": 7.25,
+        "peak_gain_pct": 12.39,
+        "drawdown_from_peak_pct": -4.57,
         "technical_deterioration": false,
-        "technical_rsi": 41.9,
-        "technical_macd_hist": 0.1846,
-        "held_score": 19.2,
-        "relative_strength_20_pct": 3.42,
+        "technical_rsi": 54.4,
+        "technical_macd_hist": 0.2117,
+        "held_score": 63.3,
+        "relative_strength_20_pct": 11.48,
         "best_replacement_score": 94.0,
         "paths": {
           "protective": 50.0,
           "opportunity120": 0.0,
-          "thesis_failure": 31.6
+          "thesis_failure": 0.0
         }
       },
       "sell_signal": "--",
-      "name": "HudBay Minerals Inc."
+      "name": "MDA Space Ltd."
     },
     {
       "symbol": "PRLB",
@@ -290739,92 +290739,92 @@
       "name": "Proto Labs Inc."
     },
     {
-      "symbol": "MDA",
+      "symbol": "HBM",
       "market": "XTSE",
       "country": "CA",
-      "price": 46.33,
-      "rsi": 58.4,
-      "delta_rsi": -3.1,
-      "rvol": 0.43,
-      "support": 41.08,
-      "support_distance_pct": 11.3,
-      "support_score": 0.0,
-      "support_strength": 88.5,
-      "macd_momentum": -15.1,
-      "trend": 0.5,
-      "volatility_pct": 62.1,
-      "timing_v14": 2.7,
-      "buy_timing": 2.7,
+      "price": 26.71,
+      "rsi": 46.3,
+      "delta_rsi": -1.0,
+      "rvol": 0.17,
+      "support": 25.11,
+      "support_distance_pct": 6.0,
+      "support_score": 5.0,
+      "support_strength": 68.6,
+      "macd_momentum": 4.5,
+      "trend": -2.0,
+      "volatility_pct": 64.2,
+      "timing_v14": 22.7,
+      "buy_timing": 22.7,
       "potential_components": {
-        "relative_strength_20": 33.0,
-        "return_60": 12.4,
-        "trend": 13.0,
+        "relative_strength_20": 16.8,
+        "return_60": 0.0,
+        "trend": 0.0,
         "rvol": 0.0,
-        "rsi": 4.9
+        "rsi": 2.3
       },
-      "potential_score": 63.3,
+      "potential_score": 19.2,
       "filters": {},
       "passed": true,
       "score": 50.0,
-      "return_20_pct": 14.93,
-      "return_60_pct": 9.92,
-      "relative_strength_20_pct": 11.48,
-      "timing": 45.9,
+      "return_20_pct": 6.88,
+      "return_60_pct": -29.76,
+      "relative_strength_20_pct": 3.42,
+      "timing": 69.0,
       "timing_confidence": "A",
-      "risk": 58.1,
+      "risk": 59.5,
       "risk_confidence": "A",
-      "health": 88.6,
+      "health": 75.3,
       "health_confidence": "A",
       "filter_components": {
         "timing": {
-          "location": -9.4,
-          "extension": 2.1,
-          "structure": 8.6,
-          "confirmation": -5.4,
-          "immediate": -0.0
+          "location": 4.5,
+          "extension": 6.8,
+          "structure": 10.0,
+          "confirmation": -2.0,
+          "immediate": -0.2
         },
         "risk": {
-          "downside_vol": 9.9,
-          "drawdown": 8.6,
-          "liquidity": -8.2,
-          "gaps_history": 0.3,
-          "market_sensitivity": 0.5,
+          "downside_vol": 8.4,
+          "drawdown": 6.7,
+          "liquidity": -9.1,
+          "gaps_history": 2.4,
+          "market_sensitivity": 4.0,
           "history": -3
         },
         "health": {
-          "solvency": 13.0,
+          "solvency": 11.9,
           "balance_liquidity": 8.1,
-          "cashflow": 8.0,
-          "profitability": -0.9,
-          "stability": 4.4,
-          "structural": 6.0
+          "cashflow": -3.0,
+          "profitability": 0.9,
+          "stability": 0.6,
+          "structural": 6.8
         }
       },
       "filter_raw": {
         "timing": {
-          "atr": 1.93,
-          "support20": 39.92,
-          "resistance60": 48.55,
-          "high52": 67.9,
-          "extension_atr": 0.95,
-          "pullback20_pct": -4.57,
-          "gap3_max_pct": 1.74
+          "atr": 0.988,
+          "support20": 25.11,
+          "resistance60": 39.315,
+          "high52": 44.44,
+          "extension_atr": -0.26,
+          "pullback20_pct": -7.51,
+          "gap3_max_pct": 2.31
         },
         "risk": {
-          "downside_vol_pct": 44.7,
-          "max_drawdown_pct": 53.8,
-          "median_dollar_volume_60": 43991579,
-          "bad_gap_p02_pct": 3.3,
-          "downside_beta": 1.1
+          "downside_vol_pct": 41.1,
+          "max_drawdown_pct": 47.4,
+          "median_dollar_volume_60": 64869642,
+          "bad_gap_p02_pct": 5.4,
+          "downside_beta": 1.93
         },
         "health": {
-          "cash": 2153800000.0,
-          "debt": 959400000.0,
-          "equity": 3050000000.0,
-          "assets": 5543400000.0,
-          "ebitda": 97100000.0,
-          "revenue": 498100000.0,
-          "free_cash_flow": 59200000.0,
+          "cash": 788700000.0,
+          "debt": 890200000.0,
+          "equity": 4949600000.0,
+          "assets": 8360900000.0,
+          "ebitda": 397600000.0,
+          "revenue": 765900000.0,
+          "free_cash_flow": -2600000.0,
           "prerevenue_regime": false
         }
       },
@@ -290833,25 +290833,25 @@
         "reason": "PROTECTION DU GAIN",
         "ready": false,
         "sessions": 58,
-        "entry_price": 43.1983,
+        "entry_price": 35.4371,
         "entry_date": "2026-10-05",
-        "return_pct": 7.25,
-        "peak_gain_pct": 12.39,
-        "drawdown_from_peak_pct": -4.57,
+        "return_pct": -24.63,
+        "peak_gain_pct": 10.94,
+        "drawdown_from_peak_pct": -32.06,
         "technical_deterioration": false,
-        "technical_rsi": 54.4,
-        "technical_macd_hist": 0.2117,
-        "held_score": 63.3,
-        "relative_strength_20_pct": 11.48,
+        "technical_rsi": 41.9,
+        "technical_macd_hist": 0.1846,
+        "held_score": 19.2,
+        "relative_strength_20_pct": 3.42,
         "best_replacement_score": 94.0,
         "paths": {
           "protective": 50.0,
           "opportunity120": 0.0,
-          "thesis_failure": 0.0
+          "thesis_failure": 31.6
         }
       },
       "sell_signal": "--",
-      "name": "MDA Space Ltd."
+      "name": "HudBay Minerals Inc."
     },
     {
       "symbol": "TER",
@@ -290969,121 +290969,6 @@
       "name": "Teradyne Inc."
     },
     {
-      "symbol": "NTR",
-      "market": "XTSE",
-      "country": "CA",
-      "price": 96.25,
-      "rsi": 51.5,
-      "delta_rsi": 1.2,
-      "rvol": 0.7,
-      "support": 92.04,
-      "support_distance_pct": 4.4,
-      "support_score": 5.0,
-      "support_strength": 102.2,
-      "macd_momentum": 23.3,
-      "trend": -2.0,
-      "volatility_pct": 31.6,
-      "timing_v14": 24.9,
-      "buy_timing": 24.9,
-      "potential_components": {
-        "relative_strength_20": 4.8,
-        "return_60": 1.1,
-        "trend": 0.0,
-        "rvol": 0.7,
-        "rsi": 3.5
-      },
-      "potential_score": 10.2,
-      "filters": {},
-      "passed": true,
-      "score": 48.3,
-      "return_20_pct": 0.87,
-      "return_60_pct": -3.69,
-      "relative_strength_20_pct": -2.58,
-      "timing": 68.6,
-      "timing_confidence": "A",
-      "risk": 33.4,
-      "risk_confidence": "A",
-      "health": 33.4,
-      "health_confidence": "A",
-      "filter_components": {
-        "timing": {
-          "location": -1.0,
-          "extension": 6.1,
-          "structure": 9.9,
-          "confirmation": 3.5,
-          "immediate": -0.0
-        },
-        "risk": {
-          "downside_vol": -0.2,
-          "drawdown": -0.2,
-          "liquidity": -10.0,
-          "gaps_history": -0.7,
-          "market_sensitivity": -2.5,
-          "history": -3
-        },
-        "health": {
-          "solvency": -13.0,
-          "balance_liquidity": 1.9,
-          "cashflow": -9.0,
-          "profitability": -0.8,
-          "stability": -0.5,
-          "structural": 4.8
-        }
-      },
-      "filter_raw": {
-        "timing": {
-          "atr": 1.974,
-          "support20": 91.4,
-          "resistance60": 103.87,
-          "high52": 114.188,
-          "extension_atr": 0.36,
-          "pullback20_pct": -3.87,
-          "gap3_max_pct": 0.58
-        },
-        "risk": {
-          "downside_vol_pct": 19.5,
-          "max_drawdown_pct": 24.3,
-          "median_dollar_volume_60": 146639381,
-          "bad_gap_p02_pct": 2.3,
-          "downside_beta": 0.5
-        },
-        "health": {
-          "cash": 919000000.0,
-          "debt": 14118000000.0,
-          "equity": 25722000000.0,
-          "assets": 52693000000.0,
-          "ebitda": 1317000000.0,
-          "revenue": 6064000000.0,
-          "free_cash_flow": -950000000.0,
-          "prerevenue_regime": false
-        }
-      },
-      "sell_v8": {
-        "score": 48.3,
-        "reason": "OPPORTUNITÉ 120",
-        "ready": false,
-        "sessions": 58,
-        "entry_price": 106.541,
-        "entry_date": "2026-10-05",
-        "return_pct": -9.66,
-        "peak_gain_pct": 0.0,
-        "drawdown_from_peak_pct": -9.66,
-        "technical_deterioration": false,
-        "technical_rsi": 44.9,
-        "technical_macd_hist": 0.3327,
-        "held_score": 10.2,
-        "relative_strength_20_pct": -2.58,
-        "best_replacement_score": 94.0,
-        "paths": {
-          "protective": 0.0,
-          "opportunity120": 48.3,
-          "thesis_failure": 48.3
-        }
-      },
-      "sell_signal": "--",
-      "name": "Nutrien Limited"
-    },
-    {
       "symbol": "CTVA",
       "market": "XNYS",
       "country": "US",
@@ -291199,92 +291084,92 @@
       "name": "Corteva Inc."
     },
     {
-      "symbol": "CNQ",
+      "symbol": "NTR",
       "market": "XTSE",
       "country": "CA",
-      "price": 66.03,
-      "rsi": 51.9,
+      "price": 96.25,
+      "rsi": 51.5,
       "delta_rsi": 1.2,
-      "rvol": 0.23,
-      "support": 61.74,
-      "support_distance_pct": 6.5,
-      "support_score": 2.0,
-      "support_strength": 100.0,
-      "macd_momentum": 27.7,
-      "trend": 1.0,
-      "volatility_pct": 32.4,
-      "timing_v14": 34.6,
-      "buy_timing": 34.6,
+      "rvol": 0.7,
+      "support": 92.04,
+      "support_distance_pct": 4.4,
+      "support_score": 5.0,
+      "support_strength": 102.2,
+      "macd_momentum": 23.3,
+      "trend": -2.0,
+      "volatility_pct": 31.6,
+      "timing_v14": 24.9,
+      "buy_timing": 24.9,
       "potential_components": {
-        "relative_strength_20": 4.9,
-        "return_60": 3.9,
-        "trend": 16.0,
-        "rvol": 0.0,
-        "rsi": 3.6
+        "relative_strength_20": 4.8,
+        "return_60": 1.1,
+        "trend": 0.0,
+        "rvol": 0.7,
+        "rsi": 3.5
       },
-      "potential_score": 28.4,
+      "potential_score": 10.2,
       "filters": {},
       "passed": true,
       "score": 48.3,
-      "return_20_pct": 0.91,
-      "return_60_pct": -0.37,
-      "relative_strength_20_pct": -2.54,
-      "timing": 61.4,
+      "return_20_pct": 0.87,
+      "return_60_pct": -3.69,
+      "relative_strength_20_pct": -2.58,
+      "timing": 68.6,
       "timing_confidence": "A",
-      "risk": 37.4,
+      "risk": 33.4,
       "risk_confidence": "A",
-      "health": 71.8,
+      "health": 33.4,
       "health_confidence": "A",
       "filter_components": {
         "timing": {
-          "location": -4.5,
-          "extension": 4.4,
-          "structure": 10.0,
-          "confirmation": 1.5,
+          "location": -1.0,
+          "extension": 6.1,
+          "structure": 9.9,
+          "confirmation": 3.5,
           "immediate": -0.0
         },
         "risk": {
-          "downside_vol": 1.4,
-          "drawdown": -0.6,
+          "downside_vol": -0.2,
+          "drawdown": -0.2,
           "liquidity": -10.0,
-          "gaps_history": 0.3,
-          "market_sensitivity": -0.7,
+          "gaps_history": -0.7,
+          "market_sensitivity": -2.5,
           "history": -3
         },
         "health": {
-          "solvency": 4.6,
-          "balance_liquidity": -1.8,
-          "cashflow": 9.0,
-          "profitability": 3.8,
-          "stability": 1.7,
-          "structural": 4.5
+          "solvency": -13.0,
+          "balance_liquidity": 1.9,
+          "cashflow": -9.0,
+          "profitability": -0.8,
+          "stability": -0.5,
+          "structural": 4.8
         }
       },
       "filter_raw": {
         "timing": {
-          "atr": 1.397,
-          "support20": 61.18,
-          "resistance60": 77.829,
-          "high52": 77.829,
-          "extension_atr": 0.61,
-          "pullback20_pct": -3.62,
-          "gap3_max_pct": 1.54
+          "atr": 1.974,
+          "support20": 91.4,
+          "resistance60": 103.87,
+          "high52": 114.188,
+          "extension_atr": 0.36,
+          "pullback20_pct": -3.87,
+          "gap3_max_pct": 0.58
         },
         "risk": {
-          "downside_vol_pct": 23.5,
-          "max_drawdown_pct": 23.1,
-          "median_dollar_volume_60": 961186314,
-          "bad_gap_p02_pct": 3.3,
-          "downside_beta": 0.87
+          "downside_vol_pct": 19.5,
+          "max_drawdown_pct": 24.3,
+          "median_dollar_volume_60": 146639381,
+          "bad_gap_p02_pct": 2.3,
+          "downside_beta": 0.5
         },
         "health": {
-          "cash": 4516000000.0,
-          "debt": 16633000000.0,
-          "equity": 46930000000.0,
-          "assets": 98745000000.0,
-          "ebitda": 6244000000.0,
-          "revenue": 15643000000.0,
-          "free_cash_flow": 5141000000.0,
+          "cash": 919000000.0,
+          "debt": 14118000000.0,
+          "equity": 25722000000.0,
+          "assets": 52693000000.0,
+          "ebitda": 1317000000.0,
+          "revenue": 6064000000.0,
+          "free_cash_flow": -950000000.0,
           "prerevenue_regime": false
         }
       },
@@ -291293,25 +291178,25 @@
         "reason": "OPPORTUNITÉ 120",
         "ready": false,
         "sessions": 58,
-        "entry_price": 69.1558,
+        "entry_price": 106.541,
         "entry_date": "2026-10-05",
-        "return_pct": -4.52,
-        "peak_gain_pct": 12.54,
-        "drawdown_from_peak_pct": -15.16,
+        "return_pct": -9.66,
+        "peak_gain_pct": 0.0,
+        "drawdown_from_peak_pct": -9.66,
         "technical_deterioration": false,
-        "technical_rsi": 48.8,
-        "technical_macd_hist": 0.3766,
-        "held_score": 28.4,
-        "relative_strength_20_pct": -2.54,
+        "technical_rsi": 44.9,
+        "technical_macd_hist": 0.3327,
+        "held_score": 10.2,
+        "relative_strength_20_pct": -2.58,
         "best_replacement_score": 94.0,
         "paths": {
-          "protective": 11.7,
+          "protective": 0.0,
           "opportunity120": 48.3,
           "thesis_failure": 48.3
         }
       },
       "sell_signal": "--",
-      "name": "Canadian Natural Resources Ltd."
+      "name": "Nutrien Limited"
     },
     {
       "symbol": "TWLO",
@@ -291429,121 +291314,6 @@
       "name": "Twilio Inc (Class A)"
     },
     {
-      "symbol": "WTS",
-      "market": "XNYS",
-      "country": "US",
-      "price": 357.37,
-      "rsi": 52.7,
-      "delta_rsi": 3.2,
-      "rvol": 0.42,
-      "support": 347.02,
-      "support_distance_pct": 2.9,
-      "support_score": 9.0,
-      "support_strength": 102.6,
-      "macd_momentum": 38.4,
-      "trend": 2.0,
-      "volatility_pct": 28.0,
-      "timing_v14": 27.4,
-      "buy_timing": 27.4,
-      "potential_components": {
-        "relative_strength_20": 3.5,
-        "return_60": 5.1,
-        "trend": 20.0,
-        "rvol": 0.0,
-        "rsi": 3.8
-      },
-      "potential_score": 32.4,
-      "filters": {},
-      "passed": true,
-      "score": 48.3,
-      "return_20_pct": 0.23,
-      "return_60_pct": 1.08,
-      "relative_strength_20_pct": -3.23,
-      "timing": 67.6,
-      "timing_confidence": "A",
-      "risk": 31.9,
-      "risk_confidence": "A",
-      "health": 95.8,
-      "health_confidence": "A",
-      "filter_components": {
-        "timing": {
-          "location": 0.0,
-          "extension": 6.0,
-          "structure": 10.0,
-          "confirmation": 1.7,
-          "immediate": -0.0
-        },
-        "risk": {
-          "downside_vol": -1.3,
-          "drawdown": -1.6,
-          "liquidity": -9.7,
-          "gaps_history": -1.4,
-          "market_sensitivity": -1.0,
-          "history": -3
-        },
-        "health": {
-          "solvency": 13.0,
-          "balance_liquidity": 9.0,
-          "cashflow": 9.0,
-          "profitability": 3.7,
-          "stability": 4.1,
-          "structural": 7.0
-        }
-      },
-      "filter_raw": {
-        "timing": {
-          "atr": 9.131,
-          "support20": 339.13,
-          "resistance60": 377.77,
-          "high52": 393.168,
-          "extension_atr": 0.38,
-          "pullback20_pct": -5.4,
-          "gap3_max_pct": 0.77
-        },
-        "risk": {
-          "downside_vol_pct": 16.6,
-          "max_drawdown_pct": 19.5,
-          "median_dollar_volume_60": 86371447,
-          "bad_gap_p02_pct": 1.6,
-          "downside_beta": 0.8
-        },
-        "health": {
-          "cash": 444800000.0,
-          "debt": 98200000.0,
-          "equity": 2319400000.0,
-          "assets": 3076800000.0,
-          "ebitda": 211800000.0,
-          "revenue": 728000000.0,
-          "free_cash_flow": 131900000.0,
-          "prerevenue_regime": false
-        }
-      },
-      "sell_v8": {
-        "score": 48.3,
-        "reason": "OPPORTUNITÉ 120",
-        "ready": false,
-        "sessions": 58,
-        "entry_price": 377.92,
-        "entry_date": "2026-10-05",
-        "return_pct": -5.44,
-        "peak_gain_pct": 0.0,
-        "drawdown_from_peak_pct": -5.44,
-        "technical_deterioration": false,
-        "technical_rsi": 37.0,
-        "technical_macd_hist": 0.0917,
-        "held_score": 32.4,
-        "relative_strength_20_pct": -3.23,
-        "best_replacement_score": 94.0,
-        "paths": {
-          "protective": 0.0,
-          "opportunity120": 48.3,
-          "thesis_failure": 48.3
-        }
-      },
-      "sell_signal": "--",
-      "name": "Watts Water Technologies Incorporation"
-    },
-    {
       "symbol": "H",
       "market": "XTSE",
       "country": "CA",
@@ -291659,92 +291429,322 @@
       "name": "Hydro One Limited"
     },
     {
-      "symbol": "CRSR",
-      "market": "XNYS",
-      "country": "US",
-      "price": 11.47,
-      "rsi": 46.4,
-      "delta_rsi": -1.7,
-      "rvol": 0.42,
-      "support": 10.44,
-      "support_distance_pct": 9.0,
+      "symbol": "CNQ",
+      "market": "XTSE",
+      "country": "CA",
+      "price": 66.03,
+      "rsi": 51.9,
+      "delta_rsi": 1.2,
+      "rvol": 0.23,
+      "support": 61.74,
+      "support_distance_pct": 6.5,
       "support_score": 2.0,
-      "support_strength": 81.5,
-      "macd_momentum": 2.6,
+      "support_strength": 100.0,
+      "macd_momentum": 27.7,
       "trend": 1.0,
-      "volatility_pct": 90.3,
-      "timing_v14": 30.7,
-      "buy_timing": 30.7,
+      "volatility_pct": 32.4,
+      "timing_v14": 34.6,
+      "buy_timing": 34.6,
       "potential_components": {
-        "relative_strength_20": 0.0,
-        "return_60": 0.0,
+        "relative_strength_20": 4.9,
+        "return_60": 3.9,
         "trend": 16.0,
         "rvol": 0.0,
-        "rsi": 2.4
+        "rsi": 3.6
       },
-      "potential_score": 18.4,
+      "potential_score": 28.4,
       "filters": {},
       "passed": true,
-      "score": 47.5,
-      "return_20_pct": -2.88,
-      "return_60_pct": -15.04,
-      "relative_strength_20_pct": -6.33,
-      "timing": 62.2,
+      "score": 48.3,
+      "return_20_pct": 0.91,
+      "return_60_pct": -0.37,
+      "relative_strength_20_pct": -2.54,
+      "timing": 61.4,
       "timing_confidence": "A",
-      "risk": 66.8,
+      "risk": 37.4,
       "risk_confidence": "A",
-      "health": 47.8,
+      "health": 71.8,
       "health_confidence": "A",
       "filter_components": {
         "timing": {
-          "location": 2.6,
-          "extension": 6.7,
-          "structure": 6.0,
-          "confirmation": -3.1,
+          "location": -4.5,
+          "extension": 4.4,
+          "structure": 10.0,
+          "confirmation": 1.5,
           "immediate": -0.0
         },
         "risk": {
-          "downside_vol": 8.8,
-          "drawdown": 11.5,
-          "liquidity": -5.6,
-          "gaps_history": 1.1,
-          "market_sensitivity": 4.0,
+          "downside_vol": 1.4,
+          "drawdown": -0.6,
+          "liquidity": -10.0,
+          "gaps_history": 0.3,
+          "market_sensitivity": -0.7,
           "history": -3
         },
         "health": {
-          "solvency": -5.0,
-          "balance_liquidity": 3.1,
-          "cashflow": -6.8,
-          "profitability": -2.1,
-          "stability": 3.5,
-          "structural": 5.1
+          "solvency": 4.6,
+          "balance_liquidity": -1.8,
+          "cashflow": 9.0,
+          "profitability": 3.8,
+          "stability": 1.7,
+          "structural": 4.5
         }
       },
       "filter_raw": {
         "timing": {
-          "atr": 0.49,
-          "support20": 10.535,
-          "resistance60": 14.45,
-          "high52": 14.978,
-          "extension_atr": -0.28,
-          "pullback20_pct": -11.57,
-          "gap3_max_pct": 1.81
+          "atr": 1.397,
+          "support20": 61.18,
+          "resistance60": 77.829,
+          "high52": 77.829,
+          "extension_atr": 0.61,
+          "pullback20_pct": -3.62,
+          "gap3_max_pct": 1.54
         },
         "risk": {
-          "downside_vol_pct": 42.0,
-          "max_drawdown_pct": 63.4,
-          "median_dollar_volume_60": 13097802,
-          "bad_gap_p02_pct": 4.1,
-          "downside_beta": 2.04
+          "downside_vol_pct": 23.5,
+          "max_drawdown_pct": 23.1,
+          "median_dollar_volume_60": 961186314,
+          "bad_gap_p02_pct": 3.3,
+          "downside_beta": 0.87
         },
         "health": {
-          "cash": 134595000.0,
-          "debt": 188627000.0,
-          "equity": 673647000.0,
-          "assets": 1338118000.0,
-          "ebitda": 12992000.0,
-          "revenue": 367025000.0,
-          "free_cash_flow": -16697000.0,
+          "cash": 4516000000.0,
+          "debt": 16633000000.0,
+          "equity": 46930000000.0,
+          "assets": 98745000000.0,
+          "ebitda": 6244000000.0,
+          "revenue": 15643000000.0,
+          "free_cash_flow": 5141000000.0,
+          "prerevenue_regime": false
+        }
+      },
+      "sell_v8": {
+        "score": 48.3,
+        "reason": "OPPORTUNITÉ 120",
+        "ready": false,
+        "sessions": 58,
+        "entry_price": 69.1558,
+        "entry_date": "2026-10-05",
+        "return_pct": -4.52,
+        "peak_gain_pct": 12.54,
+        "drawdown_from_peak_pct": -15.16,
+        "technical_deterioration": false,
+        "technical_rsi": 48.8,
+        "technical_macd_hist": 0.3766,
+        "held_score": 28.4,
+        "relative_strength_20_pct": -2.54,
+        "best_replacement_score": 94.0,
+        "paths": {
+          "protective": 11.7,
+          "opportunity120": 48.3,
+          "thesis_failure": 48.3
+        }
+      },
+      "sell_signal": "--",
+      "name": "Canadian Natural Resources Ltd."
+    },
+    {
+      "symbol": "WTS",
+      "market": "XNYS",
+      "country": "US",
+      "price": 357.37,
+      "rsi": 52.7,
+      "delta_rsi": 3.2,
+      "rvol": 0.42,
+      "support": 347.02,
+      "support_distance_pct": 2.9,
+      "support_score": 9.0,
+      "support_strength": 102.6,
+      "macd_momentum": 38.4,
+      "trend": 2.0,
+      "volatility_pct": 28.0,
+      "timing_v14": 27.4,
+      "buy_timing": 27.4,
+      "potential_components": {
+        "relative_strength_20": 3.5,
+        "return_60": 5.1,
+        "trend": 20.0,
+        "rvol": 0.0,
+        "rsi": 3.8
+      },
+      "potential_score": 32.4,
+      "filters": {},
+      "passed": true,
+      "score": 48.3,
+      "return_20_pct": 0.23,
+      "return_60_pct": 1.08,
+      "relative_strength_20_pct": -3.23,
+      "timing": 67.6,
+      "timing_confidence": "A",
+      "risk": 31.9,
+      "risk_confidence": "A",
+      "health": 95.8,
+      "health_confidence": "A",
+      "filter_components": {
+        "timing": {
+          "location": 0.0,
+          "extension": 6.0,
+          "structure": 10.0,
+          "confirmation": 1.7,
+          "immediate": -0.0
+        },
+        "risk": {
+          "downside_vol": -1.3,
+          "drawdown": -1.6,
+          "liquidity": -9.7,
+          "gaps_history": -1.4,
+          "market_sensitivity": -1.0,
+          "history": -3
+        },
+        "health": {
+          "solvency": 13.0,
+          "balance_liquidity": 9.0,
+          "cashflow": 9.0,
+          "profitability": 3.7,
+          "stability": 4.1,
+          "structural": 7.0
+        }
+      },
+      "filter_raw": {
+        "timing": {
+          "atr": 9.131,
+          "support20": 339.13,
+          "resistance60": 377.77,
+          "high52": 393.168,
+          "extension_atr": 0.38,
+          "pullback20_pct": -5.4,
+          "gap3_max_pct": 0.77
+        },
+        "risk": {
+          "downside_vol_pct": 16.6,
+          "max_drawdown_pct": 19.5,
+          "median_dollar_volume_60": 86371447,
+          "bad_gap_p02_pct": 1.6,
+          "downside_beta": 0.8
+        },
+        "health": {
+          "cash": 444800000.0,
+          "debt": 98200000.0,
+          "equity": 2319400000.0,
+          "assets": 3076800000.0,
+          "ebitda": 211800000.0,
+          "revenue": 728000000.0,
+          "free_cash_flow": 131900000.0,
+          "prerevenue_regime": false
+        }
+      },
+      "sell_v8": {
+        "score": 48.3,
+        "reason": "OPPORTUNITÉ 120",
+        "ready": false,
+        "sessions": 58,
+        "entry_price": 377.92,
+        "entry_date": "2026-10-05",
+        "return_pct": -5.44,
+        "peak_gain_pct": 0.0,
+        "drawdown_from_peak_pct": -5.44,
+        "technical_deterioration": false,
+        "technical_rsi": 37.0,
+        "technical_macd_hist": 0.0917,
+        "held_score": 32.4,
+        "relative_strength_20_pct": -3.23,
+        "best_replacement_score": 94.0,
+        "paths": {
+          "protective": 0.0,
+          "opportunity120": 48.3,
+          "thesis_failure": 48.3
+        }
+      },
+      "sell_signal": "--",
+      "name": "Watts Water Technologies Incorporation"
+    },
+    {
+      "symbol": "ERO",
+      "market": "XTSE",
+      "country": "CA",
+      "price": 28.77,
+      "rsi": 36.9,
+      "delta_rsi": -0.5,
+      "rvol": 0.19,
+      "support": 27.35,
+      "support_distance_pct": 4.9,
+      "support_score": 5.0,
+      "support_strength": 69.6,
+      "macd_momentum": 11.2,
+      "trend": -2.0,
+      "volatility_pct": 65.7,
+      "timing_v14": 30.9,
+      "buy_timing": 30.9,
+      "potential_components": {
+        "relative_strength_20": 0.0,
+        "return_60": 0.0,
+        "trend": 0.0,
+        "rvol": 0.0,
+        "rsi": 0.2
+      },
+      "potential_score": 0.2,
+      "filters": {},
+      "passed": true,
+      "score": 47.5,
+      "return_20_pct": -10.4,
+      "return_60_pct": -44.97,
+      "relative_strength_20_pct": -13.86,
+      "timing": 54.4,
+      "timing_confidence": "A",
+      "risk": 61.7,
+      "risk_confidence": "A",
+      "health": 79.3,
+      "health_confidence": "A",
+      "filter_components": {
+        "timing": {
+          "location": 7.7,
+          "extension": -2.1,
+          "structure": 2.0,
+          "confirmation": -2.7,
+          "immediate": -0.4
+        },
+        "risk": {
+          "downside_vol": 8.0,
+          "drawdown": 7.6,
+          "liquidity": -6.8,
+          "gaps_history": 1.9,
+          "market_sensitivity": 4.0,
+          "history": -3
+        },
+        "health": {
+          "solvency": 4.5,
+          "balance_liquidity": 1.6,
+          "cashflow": 9.0,
+          "profitability": 5.9,
+          "stability": 1.3,
+          "structural": 7.0
+        }
+      },
+      "filter_raw": {
+        "timing": {
+          "atr": 1.264,
+          "support20": 27.35,
+          "resistance60": 55.67,
+          "high52": 56.62,
+          "extension_atr": -1.56,
+          "pullback20_pct": -13.06,
+          "gap3_max_pct": 2.67
+        },
+        "risk": {
+          "downside_vol_pct": 39.9,
+          "max_drawdown_pct": 50.4,
+          "median_dollar_volume_60": 22829202,
+          "bad_gap_p02_pct": 4.9,
+          "downside_beta": 2.02
+        },
+        "health": {
+          "cash": 114053000.0,
+          "debt": 488229000.0,
+          "equity": 1333071000.0,
+          "assets": 2204528000.0,
+          "ebitda": 191510000.0,
+          "revenue": 348034000.0,
+          "free_cash_flow": 115813000.0,
           "prerevenue_regime": false
         }
       },
@@ -291753,25 +291753,25 @@
         "reason": "THÈSE ÉCHOUÉE",
         "ready": false,
         "sessions": 57,
-        "entry_price": 13.7133,
+        "entry_price": 52.69,
         "entry_date": "2026-10-06",
-        "return_pct": -16.36,
-        "peak_gain_pct": 5.37,
-        "drawdown_from_peak_pct": -20.62,
+        "return_pct": -45.4,
+        "peak_gain_pct": 3.85,
+        "drawdown_from_peak_pct": -47.42,
         "technical_deterioration": false,
-        "technical_rsi": 38.4,
-        "technical_macd_hist": 0.0575,
-        "held_score": 18.4,
-        "relative_strength_20_pct": -6.33,
+        "technical_rsi": 35.0,
+        "technical_macd_hist": 0.3558,
+        "held_score": 0.2,
+        "relative_strength_20_pct": -13.86,
         "best_replacement_score": 94.0,
         "paths": {
-          "protective": 35.8,
+          "protective": 25.7,
           "opportunity120": 0.0,
           "thesis_failure": 47.5
         }
       },
       "sell_signal": "--",
-      "name": "Corsair Gaming Inc"
+      "name": "Ero Copper Corp"
     }
   ],
   "sell_by_portfolio": {
@@ -292237,92 +292237,92 @@
         "name": "Okta Inc (Class A)"
       },
       {
-        "symbol": "HBM",
+        "symbol": "MDA",
         "market": "XTSE",
         "country": "CA",
-        "price": 26.71,
-        "rsi": 46.3,
-        "delta_rsi": -1.0,
-        "rvol": 0.17,
-        "support": 25.11,
-        "support_distance_pct": 6.0,
-        "support_score": 5.0,
-        "support_strength": 68.6,
-        "macd_momentum": 4.5,
-        "trend": -2.0,
-        "volatility_pct": 64.2,
-        "timing_v14": 22.7,
-        "buy_timing": 22.7,
+        "price": 46.33,
+        "rsi": 58.4,
+        "delta_rsi": -3.1,
+        "rvol": 0.43,
+        "support": 41.08,
+        "support_distance_pct": 11.3,
+        "support_score": 0.0,
+        "support_strength": 88.5,
+        "macd_momentum": -15.1,
+        "trend": 0.5,
+        "volatility_pct": 62.1,
+        "timing_v14": 2.7,
+        "buy_timing": 2.7,
         "potential_components": {
-          "relative_strength_20": 16.8,
-          "return_60": 0.0,
-          "trend": 0.0,
+          "relative_strength_20": 33.0,
+          "return_60": 12.4,
+          "trend": 13.0,
           "rvol": 0.0,
-          "rsi": 2.3
+          "rsi": 4.9
         },
-        "potential_score": 19.2,
+        "potential_score": 63.3,
         "filters": {},
         "passed": true,
         "score": 50.0,
-        "return_20_pct": 6.88,
-        "return_60_pct": -29.76,
-        "relative_strength_20_pct": 3.42,
-        "timing": 69.0,
+        "return_20_pct": 14.93,
+        "return_60_pct": 9.92,
+        "relative_strength_20_pct": 11.48,
+        "timing": 45.9,
         "timing_confidence": "A",
-        "risk": 59.5,
+        "risk": 58.1,
         "risk_confidence": "A",
-        "health": 75.3,
+        "health": 88.6,
         "health_confidence": "A",
         "filter_components": {
           "timing": {
-            "location": 4.5,
-            "extension": 6.8,
-            "structure": 10.0,
-            "confirmation": -2.0,
-            "immediate": -0.2
+            "location": -9.4,
+            "extension": 2.1,
+            "structure": 8.6,
+            "confirmation": -5.4,
+            "immediate": -0.0
           },
           "risk": {
-            "downside_vol": 8.4,
-            "drawdown": 6.7,
-            "liquidity": -9.1,
-            "gaps_history": 2.4,
-            "market_sensitivity": 4.0,
+            "downside_vol": 9.9,
+            "drawdown": 8.6,
+            "liquidity": -8.2,
+            "gaps_history": 0.3,
+            "market_sensitivity": 0.5,
             "history": -3
           },
           "health": {
-            "solvency": 11.9,
+            "solvency": 13.0,
             "balance_liquidity": 8.1,
-            "cashflow": -3.0,
-            "profitability": 0.9,
-            "stability": 0.6,
-            "structural": 6.8
+            "cashflow": 8.0,
+            "profitability": -0.9,
+            "stability": 4.4,
+            "structural": 6.0
           }
         },
         "filter_raw": {
           "timing": {
-            "atr": 0.988,
-            "support20": 25.11,
-            "resistance60": 39.315,
-            "high52": 44.44,
-            "extension_atr": -0.26,
-            "pullback20_pct": -7.51,
-            "gap3_max_pct": 2.31
+            "atr": 1.93,
+            "support20": 39.92,
+            "resistance60": 48.55,
+            "high52": 67.9,
+            "extension_atr": 0.95,
+            "pullback20_pct": -4.57,
+            "gap3_max_pct": 1.74
           },
           "risk": {
-            "downside_vol_pct": 41.1,
-            "max_drawdown_pct": 47.4,
-            "median_dollar_volume_60": 64869642,
-            "bad_gap_p02_pct": 5.4,
-            "downside_beta": 1.93
+            "downside_vol_pct": 44.7,
+            "max_drawdown_pct": 53.8,
+            "median_dollar_volume_60": 43991579,
+            "bad_gap_p02_pct": 3.3,
+            "downside_beta": 1.1
           },
           "health": {
-            "cash": 788700000.0,
-            "debt": 890200000.0,
-            "equity": 4949600000.0,
-            "assets": 8360900000.0,
-            "ebitda": 397600000.0,
-            "revenue": 765900000.0,
-            "free_cash_flow": -2600000.0,
+            "cash": 2153800000.0,
+            "debt": 959400000.0,
+            "equity": 3050000000.0,
+            "assets": 5543400000.0,
+            "ebitda": 97100000.0,
+            "revenue": 498100000.0,
+            "free_cash_flow": 59200000.0,
             "prerevenue_regime": false
           }
         },
@@ -292331,25 +292331,25 @@
           "reason": "PROTECTION DU GAIN",
           "ready": false,
           "sessions": 58,
-          "entry_price": 35.4371,
+          "entry_price": 43.1983,
           "entry_date": "2026-10-05",
-          "return_pct": -24.63,
-          "peak_gain_pct": 10.94,
-          "drawdown_from_peak_pct": -32.06,
+          "return_pct": 7.25,
+          "peak_gain_pct": 12.39,
+          "drawdown_from_peak_pct": -4.57,
           "technical_deterioration": false,
-          "technical_rsi": 41.9,
-          "technical_macd_hist": 0.1846,
-          "held_score": 19.2,
-          "relative_strength_20_pct": 3.42,
+          "technical_rsi": 54.4,
+          "technical_macd_hist": 0.2117,
+          "held_score": 63.3,
+          "relative_strength_20_pct": 11.48,
           "best_replacement_score": 94.0,
           "paths": {
             "protective": 50.0,
             "opportunity120": 0.0,
-            "thesis_failure": 31.6
+            "thesis_failure": 0.0
           }
         },
         "sell_signal": "--",
-        "name": "HudBay Minerals Inc."
+        "name": "MDA Space Ltd."
       },
       {
         "symbol": "PRLB",
@@ -292467,92 +292467,92 @@
         "name": "Proto Labs Inc."
       },
       {
-        "symbol": "MDA",
+        "symbol": "HBM",
         "market": "XTSE",
         "country": "CA",
-        "price": 46.33,
-        "rsi": 58.4,
-        "delta_rsi": -3.1,
-        "rvol": 0.43,
-        "support": 41.08,
-        "support_distance_pct": 11.3,
-        "support_score": 0.0,
-        "support_strength": 88.5,
-        "macd_momentum": -15.1,
-        "trend": 0.5,
-        "volatility_pct": 62.1,
-        "timing_v14": 2.7,
-        "buy_timing": 2.7,
+        "price": 26.71,
+        "rsi": 46.3,
+        "delta_rsi": -1.0,
+        "rvol": 0.17,
+        "support": 25.11,
+        "support_distance_pct": 6.0,
+        "support_score": 5.0,
+        "support_strength": 68.6,
+        "macd_momentum": 4.5,
+        "trend": -2.0,
+        "volatility_pct": 64.2,
+        "timing_v14": 22.7,
+        "buy_timing": 22.7,
         "potential_components": {
-          "relative_strength_20": 33.0,
-          "return_60": 12.4,
-          "trend": 13.0,
+          "relative_strength_20": 16.8,
+          "return_60": 0.0,
+          "trend": 0.0,
           "rvol": 0.0,
-          "rsi": 4.9
+          "rsi": 2.3
         },
-        "potential_score": 63.3,
+        "potential_score": 19.2,
         "filters": {},
         "passed": true,
         "score": 50.0,
-        "return_20_pct": 14.93,
-        "return_60_pct": 9.92,
-        "relative_strength_20_pct": 11.48,
-        "timing": 45.9,
+        "return_20_pct": 6.88,
+        "return_60_pct": -29.76,
+        "relative_strength_20_pct": 3.42,
+        "timing": 69.0,
         "timing_confidence": "A",
-        "risk": 58.1,
+        "risk": 59.5,
         "risk_confidence": "A",
-        "health": 88.6,
+        "health": 75.3,
         "health_confidence": "A",
         "filter_components": {
           "timing": {
-            "location": -9.4,
-            "extension": 2.1,
-            "structure": 8.6,
-            "confirmation": -5.4,
-            "immediate": -0.0
+            "location": 4.5,
+            "extension": 6.8,
+            "structure": 10.0,
+            "confirmation": -2.0,
+            "immediate": -0.2
           },
           "risk": {
-            "downside_vol": 9.9,
-            "drawdown": 8.6,
-            "liquidity": -8.2,
-            "gaps_history": 0.3,
-            "market_sensitivity": 0.5,
+            "downside_vol": 8.4,
+            "drawdown": 6.7,
+            "liquidity": -9.1,
+            "gaps_history": 2.4,
+            "market_sensitivity": 4.0,
             "history": -3
           },
           "health": {
-            "solvency": 13.0,
+            "solvency": 11.9,
             "balance_liquidity": 8.1,
-            "cashflow": 8.0,
-            "profitability": -0.9,
-            "stability": 4.4,
-            "structural": 6.0
+            "cashflow": -3.0,
+            "profitability": 0.9,
+            "stability": 0.6,
+            "structural": 6.8
           }
         },
         "filter_raw": {
           "timing": {
-            "atr": 1.93,
-            "support20": 39.92,
-            "resistance60": 48.55,
-            "high52": 67.9,
-            "extension_atr": 0.95,
-            "pullback20_pct": -4.57,
-            "gap3_max_pct": 1.74
+            "atr": 0.988,
+            "support20": 25.11,
+            "resistance60": 39.315,
+            "high52": 44.44,
+            "extension_atr": -0.26,
+            "pullback20_pct": -7.51,
+            "gap3_max_pct": 2.31
           },
           "risk": {
-            "downside_vol_pct": 44.7,
-            "max_drawdown_pct": 53.8,
-            "median_dollar_volume_60": 43991579,
-            "bad_gap_p02_pct": 3.3,
-            "downside_beta": 1.1
+            "downside_vol_pct": 41.1,
+            "max_drawdown_pct": 47.4,
+            "median_dollar_volume_60": 64869642,
+            "bad_gap_p02_pct": 5.4,
+            "downside_beta": 1.93
           },
           "health": {
-            "cash": 2153800000.0,
-            "debt": 959400000.0,
-            "equity": 3050000000.0,
-            "assets": 5543400000.0,
-            "ebitda": 97100000.0,
-            "revenue": 498100000.0,
-            "free_cash_flow": 59200000.0,
+            "cash": 788700000.0,
+            "debt": 890200000.0,
+            "equity": 4949600000.0,
+            "assets": 8360900000.0,
+            "ebitda": 397600000.0,
+            "revenue": 765900000.0,
+            "free_cash_flow": -2600000.0,
             "prerevenue_regime": false
           }
         },
@@ -292561,25 +292561,25 @@
           "reason": "PROTECTION DU GAIN",
           "ready": false,
           "sessions": 58,
-          "entry_price": 43.1983,
+          "entry_price": 35.4371,
           "entry_date": "2026-10-05",
-          "return_pct": 7.25,
-          "peak_gain_pct": 12.39,
-          "drawdown_from_peak_pct": -4.57,
+          "return_pct": -24.63,
+          "peak_gain_pct": 10.94,
+          "drawdown_from_peak_pct": -32.06,
           "technical_deterioration": false,
-          "technical_rsi": 54.4,
-          "technical_macd_hist": 0.2117,
-          "held_score": 63.3,
-          "relative_strength_20_pct": 11.48,
+          "technical_rsi": 41.9,
+          "technical_macd_hist": 0.1846,
+          "held_score": 19.2,
+          "relative_strength_20_pct": 3.42,
           "best_replacement_score": 94.0,
           "paths": {
             "protective": 50.0,
             "opportunity120": 0.0,
-            "thesis_failure": 0.0
+            "thesis_failure": 31.6
           }
         },
         "sell_signal": "--",
-        "name": "MDA Space Ltd."
+        "name": "HudBay Minerals Inc."
       },
       {
         "symbol": "TER",
@@ -292697,121 +292697,6 @@
         "name": "Teradyne Inc."
       },
       {
-        "symbol": "NTR",
-        "market": "XTSE",
-        "country": "CA",
-        "price": 96.25,
-        "rsi": 51.5,
-        "delta_rsi": 1.2,
-        "rvol": 0.7,
-        "support": 92.04,
-        "support_distance_pct": 4.4,
-        "support_score": 5.0,
-        "support_strength": 102.2,
-        "macd_momentum": 23.3,
-        "trend": -2.0,
-        "volatility_pct": 31.6,
-        "timing_v14": 24.9,
-        "buy_timing": 24.9,
-        "potential_components": {
-          "relative_strength_20": 4.8,
-          "return_60": 1.1,
-          "trend": 0.0,
-          "rvol": 0.7,
-          "rsi": 3.5
-        },
-        "potential_score": 10.2,
-        "filters": {},
-        "passed": true,
-        "score": 48.3,
-        "return_20_pct": 0.87,
-        "return_60_pct": -3.69,
-        "relative_strength_20_pct": -2.58,
-        "timing": 68.6,
-        "timing_confidence": "A",
-        "risk": 33.4,
-        "risk_confidence": "A",
-        "health": 33.4,
-        "health_confidence": "A",
-        "filter_components": {
-          "timing": {
-            "location": -1.0,
-            "extension": 6.1,
-            "structure": 9.9,
-            "confirmation": 3.5,
-            "immediate": -0.0
-          },
-          "risk": {
-            "downside_vol": -0.2,
-            "drawdown": -0.2,
-            "liquidity": -10.0,
-            "gaps_history": -0.7,
-            "market_sensitivity": -2.5,
-            "history": -3
-          },
-          "health": {
-            "solvency": -13.0,
-            "balance_liquidity": 1.9,
-            "cashflow": -9.0,
-            "profitability": -0.8,
-            "stability": -0.5,
-            "structural": 4.8
-          }
-        },
-        "filter_raw": {
-          "timing": {
-            "atr": 1.974,
-            "support20": 91.4,
-            "resistance60": 103.87,
-            "high52": 114.188,
-            "extension_atr": 0.36,
-            "pullback20_pct": -3.87,
-            "gap3_max_pct": 0.58
-          },
-          "risk": {
-            "downside_vol_pct": 19.5,
-            "max_drawdown_pct": 24.3,
-            "median_dollar_volume_60": 146639381,
-            "bad_gap_p02_pct": 2.3,
-            "downside_beta": 0.5
-          },
-          "health": {
-            "cash": 919000000.0,
-            "debt": 14118000000.0,
-            "equity": 25722000000.0,
-            "assets": 52693000000.0,
-            "ebitda": 1317000000.0,
-            "revenue": 6064000000.0,
-            "free_cash_flow": -950000000.0,
-            "prerevenue_regime": false
-          }
-        },
-        "sell_v8": {
-          "score": 48.3,
-          "reason": "OPPORTUNITÉ 120",
-          "ready": false,
-          "sessions": 58,
-          "entry_price": 106.541,
-          "entry_date": "2026-10-05",
-          "return_pct": -9.66,
-          "peak_gain_pct": 0.0,
-          "drawdown_from_peak_pct": -9.66,
-          "technical_deterioration": false,
-          "technical_rsi": 44.9,
-          "technical_macd_hist": 0.3327,
-          "held_score": 10.2,
-          "relative_strength_20_pct": -2.58,
-          "best_replacement_score": 94.0,
-          "paths": {
-            "protective": 0.0,
-            "opportunity120": 48.3,
-            "thesis_failure": 48.3
-          }
-        },
-        "sell_signal": "--",
-        "name": "Nutrien Limited"
-      },
-      {
         "symbol": "CTVA",
         "market": "XNYS",
         "country": "US",
@@ -292927,92 +292812,92 @@
         "name": "Corteva Inc."
       },
       {
-        "symbol": "CNQ",
+        "symbol": "NTR",
         "market": "XTSE",
         "country": "CA",
-        "price": 66.03,
-        "rsi": 51.9,
+        "price": 96.25,
+        "rsi": 51.5,
         "delta_rsi": 1.2,
-        "rvol": 0.23,
-        "support": 61.74,
-        "support_distance_pct": 6.5,
-        "support_score": 2.0,
-        "support_strength": 100.0,
-        "macd_momentum": 27.7,
-        "trend": 1.0,
-        "volatility_pct": 32.4,
-        "timing_v14": 34.6,
-        "buy_timing": 34.6,
+        "rvol": 0.7,
+        "support": 92.04,
+        "support_distance_pct": 4.4,
+        "support_score": 5.0,
+        "support_strength": 102.2,
+        "macd_momentum": 23.3,
+        "trend": -2.0,
+        "volatility_pct": 31.6,
+        "timing_v14": 24.9,
+        "buy_timing": 24.9,
         "potential_components": {
-          "relative_strength_20": 4.9,
-          "return_60": 3.9,
-          "trend": 16.0,
-          "rvol": 0.0,
-          "rsi": 3.6
+          "relative_strength_20": 4.8,
+          "return_60": 1.1,
+          "trend": 0.0,
+          "rvol": 0.7,
+          "rsi": 3.5
         },
-        "potential_score": 28.4,
+        "potential_score": 10.2,
         "filters": {},
         "passed": true,
         "score": 48.3,
-        "return_20_pct": 0.91,
-        "return_60_pct": -0.37,
-        "relative_strength_20_pct": -2.54,
-        "timing": 61.4,
+        "return_20_pct": 0.87,
+        "return_60_pct": -3.69,
+        "relative_strength_20_pct": -2.58,
+        "timing": 68.6,
         "timing_confidence": "A",
-        "risk": 37.4,
+        "risk": 33.4,
         "risk_confidence": "A",
-        "health": 71.8,
+        "health": 33.4,
         "health_confidence": "A",
         "filter_components": {
           "timing": {
-            "location": -4.5,
-            "extension": 4.4,
-            "structure": 10.0,
-            "confirmation": 1.5,
+            "location": -1.0,
+            "extension": 6.1,
+            "structure": 9.9,
+            "confirmation": 3.5,
             "immediate": -0.0
           },
           "risk": {
-            "downside_vol": 1.4,
-            "drawdown": -0.6,
+            "downside_vol": -0.2,
+            "drawdown": -0.2,
             "liquidity": -10.0,
-            "gaps_history": 0.3,
-            "market_sensitivity": -0.7,
+            "gaps_history": -0.7,
+            "market_sensitivity": -2.5,
             "history": -3
           },
           "health": {
-            "solvency": 4.6,
-            "balance_liquidity": -1.8,
-            "cashflow": 9.0,
-            "profitability": 3.8,
-            "stability": 1.7,
-            "structural": 4.5
+            "solvency": -13.0,
+            "balance_liquidity": 1.9,
+            "cashflow": -9.0,
+            "profitability": -0.8,
+            "stability": -0.5,
+            "structural": 4.8
           }
         },
         "filter_raw": {
           "timing": {
-            "atr": 1.397,
-            "support20": 61.18,
-            "resistance60": 77.829,
-            "high52": 77.829,
-            "extension_atr": 0.61,
-            "pullback20_pct": -3.62,
-            "gap3_max_pct": 1.54
+            "atr": 1.974,
+            "support20": 91.4,
+            "resistance60": 103.87,
+            "high52": 114.188,
+            "extension_atr": 0.36,
+            "pullback20_pct": -3.87,
+            "gap3_max_pct": 0.58
           },
           "risk": {
-            "downside_vol_pct": 23.5,
-            "max_drawdown_pct": 23.1,
-            "median_dollar_volume_60": 961186314,
-            "bad_gap_p02_pct": 3.3,
-            "downside_beta": 0.87
+            "downside_vol_pct": 19.5,
+            "max_drawdown_pct": 24.3,
+            "median_dollar_volume_60": 146639381,
+            "bad_gap_p02_pct": 2.3,
+            "downside_beta": 0.5
           },
           "health": {
-            "cash": 4516000000.0,
-            "debt": 16633000000.0,
-            "equity": 46930000000.0,
-            "assets": 98745000000.0,
-            "ebitda": 6244000000.0,
-            "revenue": 15643000000.0,
-            "free_cash_flow": 5141000000.0,
+            "cash": 919000000.0,
+            "debt": 14118000000.0,
+            "equity": 25722000000.0,
+            "assets": 52693000000.0,
+            "ebitda": 1317000000.0,
+            "revenue": 6064000000.0,
+            "free_cash_flow": -950000000.0,
             "prerevenue_regime": false
           }
         },
@@ -293021,25 +292906,25 @@
           "reason": "OPPORTUNITÉ 120",
           "ready": false,
           "sessions": 58,
-          "entry_price": 69.1558,
+          "entry_price": 106.541,
           "entry_date": "2026-10-05",
-          "return_pct": -4.52,
-          "peak_gain_pct": 12.54,
-          "drawdown_from_peak_pct": -15.16,
+          "return_pct": -9.66,
+          "peak_gain_pct": 0.0,
+          "drawdown_from_peak_pct": -9.66,
           "technical_deterioration": false,
-          "technical_rsi": 48.8,
-          "technical_macd_hist": 0.3766,
-          "held_score": 28.4,
-          "relative_strength_20_pct": -2.54,
+          "technical_rsi": 44.9,
+          "technical_macd_hist": 0.3327,
+          "held_score": 10.2,
+          "relative_strength_20_pct": -2.58,
           "best_replacement_score": 94.0,
           "paths": {
-            "protective": 11.7,
+            "protective": 0.0,
             "opportunity120": 48.3,
             "thesis_failure": 48.3
           }
         },
         "sell_signal": "--",
-        "name": "Canadian Natural Resources Ltd."
+        "name": "Nutrien Limited"
       },
       {
         "symbol": "TWLO",
@@ -293157,121 +293042,6 @@
         "name": "Twilio Inc (Class A)"
       },
       {
-        "symbol": "WTS",
-        "market": "XNYS",
-        "country": "US",
-        "price": 357.37,
-        "rsi": 52.7,
-        "delta_rsi": 3.2,
-        "rvol": 0.42,
-        "support": 347.02,
-        "support_distance_pct": 2.9,
-        "support_score": 9.0,
-        "support_strength": 102.6,
-        "macd_momentum": 38.4,
-        "trend": 2.0,
-        "volatility_pct": 28.0,
-        "timing_v14": 27.4,
-        "buy_timing": 27.4,
-        "potential_components": {
-          "relative_strength_20": 3.5,
-          "return_60": 5.1,
-          "trend": 20.0,
-          "rvol": 0.0,
-          "rsi": 3.8
-        },
-        "potential_score": 32.4,
-        "filters": {},
-        "passed": true,
-        "score": 48.3,
-        "return_20_pct": 0.23,
-        "return_60_pct": 1.08,
-        "relative_strength_20_pct": -3.23,
-        "timing": 67.6,
-        "timing_confidence": "A",
-        "risk": 31.9,
-        "risk_confidence": "A",
-        "health": 95.8,
-        "health_confidence": "A",
-        "filter_components": {
-          "timing": {
-            "location": 0.0,
-            "extension": 6.0,
-            "structure": 10.0,
-            "confirmation": 1.7,
-            "immediate": -0.0
-          },
-          "risk": {
-            "downside_vol": -1.3,
-            "drawdown": -1.6,
-            "liquidity": -9.7,
-            "gaps_history": -1.4,
-            "market_sensitivity": -1.0,
-            "history": -3
-          },
-          "health": {
-            "solvency": 13.0,
-            "balance_liquidity": 9.0,
-            "cashflow": 9.0,
-            "profitability": 3.7,
-            "stability": 4.1,
-            "structural": 7.0
-          }
-        },
-        "filter_raw": {
-          "timing": {
-            "atr": 9.131,
-            "support20": 339.13,
-            "resistance60": 377.77,
-            "high52": 393.168,
-            "extension_atr": 0.38,
-            "pullback20_pct": -5.4,
-            "gap3_max_pct": 0.77
-          },
-          "risk": {
-            "downside_vol_pct": 16.6,
-            "max_drawdown_pct": 19.5,
-            "median_dollar_volume_60": 86371447,
-            "bad_gap_p02_pct": 1.6,
-            "downside_beta": 0.8
-          },
-          "health": {
-            "cash": 444800000.0,
-            "debt": 98200000.0,
-            "equity": 2319400000.0,
-            "assets": 3076800000.0,
-            "ebitda": 211800000.0,
-            "revenue": 728000000.0,
-            "free_cash_flow": 131900000.0,
-            "prerevenue_regime": false
-          }
-        },
-        "sell_v8": {
-          "score": 48.3,
-          "reason": "OPPORTUNITÉ 120",
-          "ready": false,
-          "sessions": 58,
-          "entry_price": 377.92,
-          "entry_date": "2026-10-05",
-          "return_pct": -5.44,
-          "peak_gain_pct": 0.0,
-          "drawdown_from_peak_pct": -5.44,
-          "technical_deterioration": false,
-          "technical_rsi": 37.0,
-          "technical_macd_hist": 0.0917,
-          "held_score": 32.4,
-          "relative_strength_20_pct": -3.23,
-          "best_replacement_score": 94.0,
-          "paths": {
-            "protective": 0.0,
-            "opportunity120": 48.3,
-            "thesis_failure": 48.3
-          }
-        },
-        "sell_signal": "--",
-        "name": "Watts Water Technologies Incorporation"
-      },
-      {
         "symbol": "H",
         "market": "XTSE",
         "country": "CA",
@@ -293387,92 +293157,322 @@
         "name": "Hydro One Limited"
       },
       {
-        "symbol": "CRSR",
-        "market": "XNYS",
-        "country": "US",
-        "price": 11.47,
-        "rsi": 46.4,
-        "delta_rsi": -1.7,
-        "rvol": 0.42,
-        "support": 10.44,
-        "support_distance_pct": 9.0,
+        "symbol": "CNQ",
+        "market": "XTSE",
+        "country": "CA",
+        "price": 66.03,
+        "rsi": 51.9,
+        "delta_rsi": 1.2,
+        "rvol": 0.23,
+        "support": 61.74,
+        "support_distance_pct": 6.5,
         "support_score": 2.0,
-        "support_strength": 81.5,
-        "macd_momentum": 2.6,
+        "support_strength": 100.0,
+        "macd_momentum": 27.7,
         "trend": 1.0,
-        "volatility_pct": 90.3,
-        "timing_v14": 30.7,
-        "buy_timing": 30.7,
+        "volatility_pct": 32.4,
+        "timing_v14": 34.6,
+        "buy_timing": 34.6,
         "potential_components": {
-          "relative_strength_20": 0.0,
-          "return_60": 0.0,
+          "relative_strength_20": 4.9,
+          "return_60": 3.9,
           "trend": 16.0,
           "rvol": 0.0,
-          "rsi": 2.4
+          "rsi": 3.6
         },
-        "potential_score": 18.4,
+        "potential_score": 28.4,
         "filters": {},
         "passed": true,
-        "score": 47.5,
-        "return_20_pct": -2.88,
-        "return_60_pct": -15.04,
-        "relative_strength_20_pct": -6.33,
-        "timing": 62.2,
+        "score": 48.3,
+        "return_20_pct": 0.91,
+        "return_60_pct": -0.37,
+        "relative_strength_20_pct": -2.54,
+        "timing": 61.4,
         "timing_confidence": "A",
-        "risk": 66.8,
+        "risk": 37.4,
         "risk_confidence": "A",
-        "health": 47.8,
+        "health": 71.8,
         "health_confidence": "A",
         "filter_components": {
           "timing": {
-            "location": 2.6,
-            "extension": 6.7,
-            "structure": 6.0,
-            "confirmation": -3.1,
+            "location": -4.5,
+            "extension": 4.4,
+            "structure": 10.0,
+            "confirmation": 1.5,
             "immediate": -0.0
           },
           "risk": {
-            "downside_vol": 8.8,
-            "drawdown": 11.5,
-            "liquidity": -5.6,
-            "gaps_history": 1.1,
-            "market_sensitivity": 4.0,
+            "downside_vol": 1.4,
+            "drawdown": -0.6,
+            "liquidity": -10.0,
+            "gaps_history": 0.3,
+            "market_sensitivity": -0.7,
             "history": -3
           },
           "health": {
-            "solvency": -5.0,
-            "balance_liquidity": 3.1,
-            "cashflow": -6.8,
-            "profitability": -2.1,
-            "stability": 3.5,
-            "structural": 5.1
+            "solvency": 4.6,
+            "balance_liquidity": -1.8,
+            "cashflow": 9.0,
+            "profitability": 3.8,
+            "stability": 1.7,
+            "structural": 4.5
           }
         },
         "filter_raw": {
           "timing": {
-            "atr": 0.49,
-            "support20": 10.535,
-            "resistance60": 14.45,
-            "high52": 14.978,
-            "extension_atr": -0.28,
-            "pullback20_pct": -11.57,
-            "gap3_max_pct": 1.81
+            "atr": 1.397,
+            "support20": 61.18,
+            "resistance60": 77.829,
+            "high52": 77.829,
+            "extension_atr": 0.61,
+            "pullback20_pct": -3.62,
+            "gap3_max_pct": 1.54
           },
           "risk": {
-            "downside_vol_pct": 42.0,
-            "max_drawdown_pct": 63.4,
-            "median_dollar_volume_60": 13097802,
-            "bad_gap_p02_pct": 4.1,
-            "downside_beta": 2.04
+            "downside_vol_pct": 23.5,
+            "max_drawdown_pct": 23.1,
+            "median_dollar_volume_60": 961186314,
+            "bad_gap_p02_pct": 3.3,
+            "downside_beta": 0.87
           },
           "health": {
-            "cash": 134595000.0,
-            "debt": 188627000.0,
-            "equity": 673647000.0,
-            "assets": 1338118000.0,
-            "ebitda": 12992000.0,
-            "revenue": 367025000.0,
-            "free_cash_flow": -16697000.0,
+            "cash": 4516000000.0,
+            "debt": 16633000000.0,
+            "equity": 46930000000.0,
+            "assets": 98745000000.0,
+            "ebitda": 6244000000.0,
+            "revenue": 15643000000.0,
+            "free_cash_flow": 5141000000.0,
+            "prerevenue_regime": false
+          }
+        },
+        "sell_v8": {
+          "score": 48.3,
+          "reason": "OPPORTUNITÉ 120",
+          "ready": false,
+          "sessions": 58,
+          "entry_price": 69.1558,
+          "entry_date": "2026-10-05",
+          "return_pct": -4.52,
+          "peak_gain_pct": 12.54,
+          "drawdown_from_peak_pct": -15.16,
+          "technical_deterioration": false,
+          "technical_rsi": 48.8,
+          "technical_macd_hist": 0.3766,
+          "held_score": 28.4,
+          "relative_strength_20_pct": -2.54,
+          "best_replacement_score": 94.0,
+          "paths": {
+            "protective": 11.7,
+            "opportunity120": 48.3,
+            "thesis_failure": 48.3
+          }
+        },
+        "sell_signal": "--",
+        "name": "Canadian Natural Resources Ltd."
+      },
+      {
+        "symbol": "WTS",
+        "market": "XNYS",
+        "country": "US",
+        "price": 357.37,
+        "rsi": 52.7,
+        "delta_rsi": 3.2,
+        "rvol": 0.42,
+        "support": 347.02,
+        "support_distance_pct": 2.9,
+        "support_score": 9.0,
+        "support_strength": 102.6,
+        "macd_momentum": 38.4,
+        "trend": 2.0,
+        "volatility_pct": 28.0,
+        "timing_v14": 27.4,
+        "buy_timing": 27.4,
+        "potential_components": {
+          "relative_strength_20": 3.5,
+          "return_60": 5.1,
+          "trend": 20.0,
+          "rvol": 0.0,
+          "rsi": 3.8
+        },
+        "potential_score": 32.4,
+        "filters": {},
+        "passed": true,
+        "score": 48.3,
+        "return_20_pct": 0.23,
+        "return_60_pct": 1.08,
+        "relative_strength_20_pct": -3.23,
+        "timing": 67.6,
+        "timing_confidence": "A",
+        "risk": 31.9,
+        "risk_confidence": "A",
+        "health": 95.8,
+        "health_confidence": "A",
+        "filter_components": {
+          "timing": {
+            "location": 0.0,
+            "extension": 6.0,
+            "structure": 10.0,
+            "confirmation": 1.7,
+            "immediate": -0.0
+          },
+          "risk": {
+            "downside_vol": -1.3,
+            "drawdown": -1.6,
+            "liquidity": -9.7,
+            "gaps_history": -1.4,
+            "market_sensitivity": -1.0,
+            "history": -3
+          },
+          "health": {
+            "solvency": 13.0,
+            "balance_liquidity": 9.0,
+            "cashflow": 9.0,
+            "profitability": 3.7,
+            "stability": 4.1,
+            "structural": 7.0
+          }
+        },
+        "filter_raw": {
+          "timing": {
+            "atr": 9.131,
+            "support20": 339.13,
+            "resistance60": 377.77,
+            "high52": 393.168,
+            "extension_atr": 0.38,
+            "pullback20_pct": -5.4,
+            "gap3_max_pct": 0.77
+          },
+          "risk": {
+            "downside_vol_pct": 16.6,
+            "max_drawdown_pct": 19.5,
+            "median_dollar_volume_60": 86371447,
+            "bad_gap_p02_pct": 1.6,
+            "downside_beta": 0.8
+          },
+          "health": {
+            "cash": 444800000.0,
+            "debt": 98200000.0,
+            "equity": 2319400000.0,
+            "assets": 3076800000.0,
+            "ebitda": 211800000.0,
+            "revenue": 728000000.0,
+            "free_cash_flow": 131900000.0,
+            "prerevenue_regime": false
+          }
+        },
+        "sell_v8": {
+          "score": 48.3,
+          "reason": "OPPORTUNITÉ 120",
+          "ready": false,
+          "sessions": 58,
+          "entry_price": 377.92,
+          "entry_date": "2026-10-05",
+          "return_pct": -5.44,
+          "peak_gain_pct": 0.0,
+          "drawdown_from_peak_pct": -5.44,
+          "technical_deterioration": false,
+          "technical_rsi": 37.0,
+          "technical_macd_hist": 0.0917,
+          "held_score": 32.4,
+          "relative_strength_20_pct": -3.23,
+          "best_replacement_score": 94.0,
+          "paths": {
+            "protective": 0.0,
+            "opportunity120": 48.3,
+            "thesis_failure": 48.3
+          }
+        },
+        "sell_signal": "--",
+        "name": "Watts Water Technologies Incorporation"
+      },
+      {
+        "symbol": "ERO",
+        "market": "XTSE",
+        "country": "CA",
+        "price": 28.77,
+        "rsi": 36.9,
+        "delta_rsi": -0.5,
+        "rvol": 0.19,
+        "support": 27.35,
+        "support_distance_pct": 4.9,
+        "support_score": 5.0,
+        "support_strength": 69.6,
+        "macd_momentum": 11.2,
+        "trend": -2.0,
+        "volatility_pct": 65.7,
+        "timing_v14": 30.9,
+        "buy_timing": 30.9,
+        "potential_components": {
+          "relative_strength_20": 0.0,
+          "return_60": 0.0,
+          "trend": 0.0,
+          "rvol": 0.0,
+          "rsi": 0.2
+        },
+        "potential_score": 0.2,
+        "filters": {},
+        "passed": true,
+        "score": 47.5,
+        "return_20_pct": -10.4,
+        "return_60_pct": -44.97,
+        "relative_strength_20_pct": -13.86,
+        "timing": 54.4,
+        "timing_confidence": "A",
+        "risk": 61.7,
+        "risk_confidence": "A",
+        "health": 79.3,
+        "health_confidence": "A",
+        "filter_components": {
+          "timing": {
+            "location": 7.7,
+            "extension": -2.1,
+            "structure": 2.0,
+            "confirmation": -2.7,
+            "immediate": -0.4
+          },
+          "risk": {
+            "downside_vol": 8.0,
+            "drawdown": 7.6,
+            "liquidity": -6.8,
+            "gaps_history": 1.9,
+            "market_sensitivity": 4.0,
+            "history": -3
+          },
+          "health": {
+            "solvency": 4.5,
+            "balance_liquidity": 1.6,
+            "cashflow": 9.0,
+            "profitability": 5.9,
+            "stability": 1.3,
+            "structural": 7.0
+          }
+        },
+        "filter_raw": {
+          "timing": {
+            "atr": 1.264,
+            "support20": 27.35,
+            "resistance60": 55.67,
+            "high52": 56.62,
+            "extension_atr": -1.56,
+            "pullback20_pct": -13.06,
+            "gap3_max_pct": 2.67
+          },
+          "risk": {
+            "downside_vol_pct": 39.9,
+            "max_drawdown_pct": 50.4,
+            "median_dollar_volume_60": 22829202,
+            "bad_gap_p02_pct": 4.9,
+            "downside_beta": 2.02
+          },
+          "health": {
+            "cash": 114053000.0,
+            "debt": 488229000.0,
+            "equity": 1333071000.0,
+            "assets": 2204528000.0,
+            "ebitda": 191510000.0,
+            "revenue": 348034000.0,
+            "free_cash_flow": 115813000.0,
             "prerevenue_regime": false
           }
         },
@@ -293481,25 +293481,25 @@
           "reason": "THÈSE ÉCHOUÉE",
           "ready": false,
           "sessions": 57,
-          "entry_price": 13.7133,
+          "entry_price": 52.69,
           "entry_date": "2026-10-06",
-          "return_pct": -16.36,
-          "peak_gain_pct": 5.37,
-          "drawdown_from_peak_pct": -20.62,
+          "return_pct": -45.4,
+          "peak_gain_pct": 3.85,
+          "drawdown_from_peak_pct": -47.42,
           "technical_deterioration": false,
-          "technical_rsi": 38.4,
-          "technical_macd_hist": 0.0575,
-          "held_score": 18.4,
-          "relative_strength_20_pct": -6.33,
+          "technical_rsi": 35.0,
+          "technical_macd_hist": 0.3558,
+          "held_score": 0.2,
+          "relative_strength_20_pct": -13.86,
           "best_replacement_score": 94.0,
           "paths": {
-            "protective": 35.8,
+            "protective": 25.7,
             "opportunity120": 0.0,
             "thesis_failure": 47.5
           }
         },
         "sell_signal": "--",
-        "name": "Corsair Gaming Inc"
+        "name": "Ero Copper Corp"
       }
     ],
     "fils": [
@@ -293971,15 +293971,15 @@
         "rsi": 52.6,
         "delta_rsi": 1.3,
         "rvol": 0.16,
-        "support": 167.14,
-        "support_distance_pct": 5.4,
-        "support_score": 5.0,
-        "support_strength": 101.2,
+        "support": 170.2,
+        "support_distance_pct": 3.7,
+        "support_score": 9.0,
+        "support_strength": 103.0,
         "macd_momentum": 39.8,
         "trend": 2.0,
         "volatility_pct": 21.4,
-        "timing_v14": 30.6,
-        "buy_timing": 30.6,
+        "timing_v14": 34.6,
+        "buy_timing": 34.6,
         "potential_components": {
           "relative_strength_20": 0.5,
           "return_60": 8.2,
@@ -294309,351 +294309,6 @@
         "name": "TENAZ ENERGY CORP COMMON"
       },
       {
-        "symbol": "ENB",
-        "market": "XTSE",
-        "country": "CA",
-        "price": 70.61,
-        "rsi": 66.1,
-        "delta_rsi": 1.2,
-        "rvol": 0.27,
-        "support": 64.91,
-        "support_distance_pct": 8.1,
-        "support_score": 2.0,
-        "support_strength": 98.5,
-        "macd_momentum": 31.9,
-        "trend": 0.0,
-        "volatility_pct": 17.9,
-        "timing_v14": 20.2,
-        "buy_timing": 20.2,
-        "potential_components": {
-          "relative_strength_20": 15.1,
-          "return_60": 11.1,
-          "trend": 10.0,
-          "rvol": 0.0,
-          "rsi": 3.2
-        },
-        "potential_score": 39.4,
-        "filters": {},
-        "passed": true,
-        "score": 48.3,
-        "return_20_pct": 6.02,
-        "return_60_pct": 8.27,
-        "relative_strength_20_pct": 2.57,
-        "timing": 34.1,
-        "timing_confidence": "A",
-        "risk": 26.0,
-        "risk_confidence": "A",
-        "health": 28.6,
-        "health_confidence": "A",
-        "filter_components": {
-          "timing": {
-            "location": -11.6,
-            "extension": -5.4,
-            "structure": 1.1,
-            "confirmation": 0,
-            "immediate": -0.0
-          },
-          "risk": {
-            "downside_vol": -3.3,
-            "drawdown": -2.3,
-            "liquidity": -10.0,
-            "gaps_history": -1.9,
-            "market_sensitivity": -3.6,
-            "history": -3
-          },
-          "health": {
-            "solvency": -13.0,
-            "balance_liquidity": -3.5,
-            "cashflow": -6.3,
-            "profitability": 0.1,
-            "stability": 0.6,
-            "structural": 0.7
-          }
-        },
-        "filter_raw": {
-          "timing": {
-            "atr": 1.093,
-            "support20": 65.55,
-            "resistance60": 70.94,
-            "high52": 78.43,
-            "extension_atr": 2.04,
-            "pullback20_pct": -0.47,
-            "gap3_max_pct": 0.66
-          },
-          "risk": {
-            "downside_vol_pct": 11.8,
-            "max_drawdown_pct": 17.3,
-            "median_dollar_volume_60": 545445120,
-            "bad_gap_p02_pct": 1.1,
-            "downside_beta": 0.28
-          },
-          "health": {
-            "cash": 4898000000.0,
-            "debt": 114283000000.0,
-            "equity": 67572000000.0,
-            "assets": 238562000000.0,
-            "ebitda": 4408000000.0,
-            "revenue": 21077000000.0,
-            "free_cash_flow": -834000000.0,
-            "prerevenue_regime": false
-          }
-        },
-        "sell_v8": {
-          "score": 48.3,
-          "reason": "OPPORTUNITÉ 120",
-          "ready": false,
-          "sessions": 58,
-          "entry_price": 73.4135,
-          "entry_date": "2026-10-05",
-          "return_pct": -3.82,
-          "peak_gain_pct": 0.0,
-          "drawdown_from_peak_pct": -3.82,
-          "technical_deterioration": false,
-          "technical_rsi": 58.1,
-          "technical_macd_hist": 0.2906,
-          "held_score": 39.4,
-          "relative_strength_20_pct": 2.57,
-          "best_replacement_score": 94.0,
-          "paths": {
-            "protective": 0.0,
-            "opportunity120": 48.3,
-            "thesis_failure": 48.3
-          }
-        },
-        "sell_signal": "--",
-        "name": "Enbridge Inc"
-      },
-      {
-        "symbol": "GOLD",
-        "market": "XTSE",
-        "country": "CA",
-        "price": 0.85,
-        "rsi": 37.4,
-        "delta_rsi": -2.4,
-        "rvol": 0.53,
-        "support": 0.81,
-        "support_distance_pct": 4.7,
-        "support_score": 5.0,
-        "support_strength": 69.8,
-        "macd_momentum": 10.8,
-        "trend": -2.0,
-        "volatility_pct": 61.8,
-        "timing_v14": 23.4,
-        "buy_timing": 23.4,
-        "potential_components": {
-          "relative_strength_20": 0.0,
-          "return_60": 0.0,
-          "trend": 0.0,
-          "rvol": 0.0,
-          "rsi": 0.3
-        },
-        "potential_score": 0.3,
-        "filters": {},
-        "passed": true,
-        "score": 48.3,
-        "return_20_pct": -12.37,
-        "return_60_pct": -36.57,
-        "relative_strength_20_pct": -15.83,
-        "timing": 61.7,
-        "timing_confidence": "A",
-        "risk": 68.1,
-        "risk_confidence": "A",
-        "health": 58.2,
-        "health_confidence": "A",
-        "filter_components": {
-          "timing": {
-            "location": 9.1,
-            "extension": 0.1,
-            "structure": 2.0,
-            "confirmation": 0.5,
-            "immediate": -0.0
-          },
-          "risk": {
-            "downside_vol": 7.0,
-            "drawdown": 12.0,
-            "liquidity": 3.1,
-            "gaps_history": 1.2,
-            "market_sensitivity": -2.2,
-            "history": -3
-          },
-          "health": {
-            "solvency": 0.0,
-            "balance_liquidity": 9.0,
-            "cashflow": -0.8,
-            "profitability": -7.0,
-            "stability": 0,
-            "structural": 7.0
-          }
-        },
-        "filter_raw": {
-          "timing": {
-            "atr": 0.044,
-            "support20": 0.81,
-            "resistance60": 1.36,
-            "high52": 3.1,
-            "extension_atr": -1.23,
-            "pullback20_pct": -18.27,
-            "gap3_max_pct": 1.18
-          },
-          "risk": {
-            "downside_vol_pct": 37.5,
-            "max_drawdown_pct": 71.2,
-            "median_dollar_volume_60": 245052,
-            "bad_gap_p02_pct": 4.2,
-            "downside_beta": 0.56
-          },
-          "health": {
-            "cash": 46931000.0,
-            "debt": 225000.0,
-            "equity": 200021000.0,
-            "assets": 210454000.0,
-            "ebitda": -15004000.0,
-            "revenue": null,
-            "free_cash_flow": -12841000.0,
-            "prerevenue_regime": true
-          }
-        },
-        "sell_v8": {
-          "score": 48.3,
-          "reason": "THÈSE ÉCHOUÉE",
-          "ready": false,
-          "sessions": 58,
-          "entry_price": 5838.6114,
-          "entry_date": "2026-10-05",
-          "return_pct": -99.99,
-          "peak_gain_pct": 0.0,
-          "drawdown_from_peak_pct": -99.99,
-          "technical_deterioration": false,
-          "technical_rsi": 26.5,
-          "technical_macd_hist": 30.7085,
-          "held_score": 0.3,
-          "relative_strength_20_pct": -15.83,
-          "best_replacement_score": 94.0,
-          "paths": {
-            "protective": 0.0,
-            "opportunity120": 0.0,
-            "thesis_failure": 48.3
-          }
-        },
-        "sell_signal": "--",
-        "name": "Physically backed gold"
-      },
-      {
-        "symbol": "CNQ",
-        "market": "XTSE",
-        "country": "CA",
-        "price": 66.03,
-        "rsi": 51.9,
-        "delta_rsi": 1.2,
-        "rvol": 0.23,
-        "support": 61.74,
-        "support_distance_pct": 6.5,
-        "support_score": 2.0,
-        "support_strength": 100.0,
-        "macd_momentum": 27.7,
-        "trend": 1.0,
-        "volatility_pct": 32.4,
-        "timing_v14": 34.6,
-        "buy_timing": 34.6,
-        "potential_components": {
-          "relative_strength_20": 4.9,
-          "return_60": 3.9,
-          "trend": 16.0,
-          "rvol": 0.0,
-          "rsi": 3.6
-        },
-        "potential_score": 28.4,
-        "filters": {},
-        "passed": true,
-        "score": 48.3,
-        "return_20_pct": 0.91,
-        "return_60_pct": -0.37,
-        "relative_strength_20_pct": -2.54,
-        "timing": 61.4,
-        "timing_confidence": "A",
-        "risk": 37.4,
-        "risk_confidence": "A",
-        "health": 71.8,
-        "health_confidence": "A",
-        "filter_components": {
-          "timing": {
-            "location": -4.5,
-            "extension": 4.4,
-            "structure": 10.0,
-            "confirmation": 1.5,
-            "immediate": -0.0
-          },
-          "risk": {
-            "downside_vol": 1.4,
-            "drawdown": -0.6,
-            "liquidity": -10.0,
-            "gaps_history": 0.3,
-            "market_sensitivity": -0.7,
-            "history": -3
-          },
-          "health": {
-            "solvency": 4.6,
-            "balance_liquidity": -1.8,
-            "cashflow": 9.0,
-            "profitability": 3.8,
-            "stability": 1.7,
-            "structural": 4.5
-          }
-        },
-        "filter_raw": {
-          "timing": {
-            "atr": 1.397,
-            "support20": 61.18,
-            "resistance60": 77.829,
-            "high52": 77.829,
-            "extension_atr": 0.61,
-            "pullback20_pct": -3.62,
-            "gap3_max_pct": 1.54
-          },
-          "risk": {
-            "downside_vol_pct": 23.5,
-            "max_drawdown_pct": 23.1,
-            "median_dollar_volume_60": 961186314,
-            "bad_gap_p02_pct": 3.3,
-            "downside_beta": 0.87
-          },
-          "health": {
-            "cash": 4516000000.0,
-            "debt": 16633000000.0,
-            "equity": 46930000000.0,
-            "assets": 98745000000.0,
-            "ebitda": 6244000000.0,
-            "revenue": 15643000000.0,
-            "free_cash_flow": 5141000000.0,
-            "prerevenue_regime": false
-          }
-        },
-        "sell_v8": {
-          "score": 48.3,
-          "reason": "OPPORTUNITÉ 120",
-          "ready": false,
-          "sessions": 58,
-          "entry_price": 64.6432,
-          "entry_date": "2026-10-05",
-          "return_pct": 2.15,
-          "peak_gain_pct": 20.4,
-          "drawdown_from_peak_pct": -15.16,
-          "technical_deterioration": false,
-          "technical_rsi": 48.8,
-          "technical_macd_hist": 0.3529,
-          "held_score": 28.4,
-          "relative_strength_20_pct": -2.54,
-          "best_replacement_score": 94.0,
-          "paths": {
-            "protective": 12.4,
-            "opportunity120": 48.3,
-            "thesis_failure": 0.0
-          }
-        },
-        "sell_signal": "--",
-        "name": "Canadian Natural Resources Ltd."
-      },
-      {
         "symbol": "BSX",
         "market": "XTSE",
         "country": "CA",
@@ -294769,119 +294424,119 @@
         "name": "Boston Scientific Corp."
       },
       {
-        "symbol": "RY",
+        "symbol": "VET",
         "market": "XTSE",
         "country": "CA",
-        "price": 262.39,
-        "rsi": 43.7,
+        "price": 14.77,
+        "rsi": 48.0,
         "delta_rsi": 0.8,
-        "rvol": 0.14,
-        "support": 254.01,
-        "support_distance_pct": 3.2,
-        "support_score": 9.0,
-        "support_strength": 79.4,
-        "macd_momentum": 44.9,
+        "rvol": 0.27,
+        "support": 13.57,
+        "support_distance_pct": 8.1,
+        "support_score": 2.0,
+        "support_strength": 66.4,
+        "macd_momentum": 19.3,
         "trend": 0.0,
-        "volatility_pct": 16.5,
-        "timing_v14": 50.5,
-        "buy_timing": 50.5,
+        "volatility_pct": 50.5,
+        "timing_v14": 32.1,
+        "buy_timing": 32.1,
         "potential_components": {
-          "relative_strength_20": 0.0,
+          "relative_strength_20": 0.6,
           "return_60": 0.0,
           "trend": 10.0,
           "rvol": 0.0,
-          "rsi": 1.8
+          "rsi": 2.7
         },
-        "potential_score": 11.8,
+        "potential_score": 13.3,
         "filters": {},
         "passed": true,
         "score": 48.3,
-        "return_20_pct": -2.33,
-        "return_60_pct": -5.68,
-        "relative_strength_20_pct": -5.79,
-        "timing": 66.3,
+        "return_20_pct": -1.25,
+        "return_60_pct": -7.9,
+        "relative_strength_20_pct": -4.7,
+        "timing": 60.0,
         "timing_confidence": "A",
-        "risk": 27.0,
+        "risk": 61.3,
         "risk_confidence": "A",
-        "health": 62.0,
-        "health_confidence": "B",
+        "health": 53.1,
+        "health_confidence": "A",
         "filter_components": {
           "timing": {
-            "location": -0.1,
-            "extension": 6.3,
-            "structure": 10.0,
-            "confirmation": 0.1,
+            "location": -3.7,
+            "extension": 8.3,
+            "structure": 6.0,
+            "confirmation": -0.6,
             "immediate": -0.0
           },
           "risk": {
-            "downside_vol": -3.1,
-            "drawdown": -2.9,
-            "liquidity": -10.0,
-            "gaps_history": -1.7,
-            "market_sensitivity": -2.3,
+            "downside_vol": 8.0,
+            "drawdown": 6.8,
+            "liquidity": -5.8,
+            "gaps_history": 1.9,
+            "market_sensitivity": 3.4,
             "history": -3
           },
           "health": {
-            "solvency": 0,
-            "balance_liquidity": 0,
+            "solvency": -4.0,
+            "balance_liquidity": -4.6,
             "cashflow": 9.0,
-            "profitability": 1.9,
-            "stability": 5.0,
-            "structural": -3.8
+            "profitability": -3.2,
+            "stability": 3.7,
+            "structural": 2.2
           }
         },
         "filter_raw": {
           "timing": {
-            "atr": 3.799,
-            "support20": 253.56,
-            "resistance60": 295.49,
-            "high52": 302.65,
-            "extension_atr": -0.33,
-            "pullback20_pct": -3.6,
-            "gap3_max_pct": 0.46
+            "atr": 0.417,
+            "support20": 13.57,
+            "resistance60": 19.929,
+            "high52": 19.929,
+            "extension_atr": 0.04,
+            "pullback20_pct": -8.8,
+            "gap3_max_pct": 1.82
           },
           "risk": {
-            "downside_vol_pct": 12.2,
-            "max_drawdown_pct": 15.2,
-            "median_dollar_volume_60": 861189093,
-            "bad_gap_p02_pct": 1.3,
-            "downside_beta": 0.54
+            "downside_vol_pct": 40.0,
+            "max_drawdown_pct": 47.6,
+            "median_dollar_volume_60": 14417227,
+            "bad_gap_p02_pct": 4.9,
+            "downside_beta": 1.69
           },
           "health": {
-            "cash": 114574000000.0,
-            "debt": 595325000000.0,
-            "equity": 145036000000.0,
-            "assets": 2498817000000.0,
-            "ebitda": null,
-            "revenue": 18245000000.0,
-            "free_cash_flow": 34357000000.0,
+            "cash": 44135000.0,
+            "debt": 1226419000.0,
+            "equity": 2068030000.0,
+            "assets": 5726637000.0,
+            "ebitda": 301858000.0,
+            "revenue": 565819000.0,
+            "free_cash_flow": 126963000.0,
             "prerevenue_regime": false
           }
         },
         "sell_v8": {
           "score": 48.3,
-          "reason": "OPPORTUNITÉ 120",
+          "reason": "THÈSE ÉCHOUÉE",
           "ready": false,
           "sessions": 58,
-          "entry_price": 269.4063,
+          "entry_price": 18.5401,
           "entry_date": "2026-10-05",
-          "return_pct": -2.6,
-          "peak_gain_pct": 9.68,
-          "drawdown_from_peak_pct": -11.2,
+          "return_pct": -20.34,
+          "peak_gain_pct": 7.49,
+          "drawdown_from_peak_pct": -25.89,
           "technical_deterioration": false,
-          "technical_rsi": 36.1,
-          "technical_macd_hist": 0.5175,
-          "held_score": 11.8,
-          "relative_strength_20_pct": -5.79,
+          "technical_rsi": 44.6,
+          "technical_macd_hist": 0.0915,
+          "held_score": 13.3,
+          "relative_strength_20_pct": -4.7,
           "best_replacement_score": 94.0,
           "paths": {
-            "protective": 8.8,
-            "opportunity120": 48.3,
+            "protective": 35.3,
+            "opportunity120": 0.0,
             "thesis_failure": 48.3
           }
         },
         "sell_signal": "--",
-        "name": "Royal Bank of Canada"
+        "name": "Vermilion Energy Inc"
       },
       {
         "symbol": "H",
@@ -294999,6 +294654,121 @@
         "name": "Hydro One Limited"
       },
       {
+        "symbol": "GOLD",
+        "market": "XTSE",
+        "country": "CA",
+        "price": 0.85,
+        "rsi": 37.4,
+        "delta_rsi": -2.4,
+        "rvol": 0.53,
+        "support": 0.81,
+        "support_distance_pct": 4.7,
+        "support_score": 5.0,
+        "support_strength": 69.8,
+        "macd_momentum": 10.8,
+        "trend": -2.0,
+        "volatility_pct": 61.8,
+        "timing_v14": 23.4,
+        "buy_timing": 23.4,
+        "potential_components": {
+          "relative_strength_20": 0.0,
+          "return_60": 0.0,
+          "trend": 0.0,
+          "rvol": 0.0,
+          "rsi": 0.3
+        },
+        "potential_score": 0.3,
+        "filters": {},
+        "passed": true,
+        "score": 48.3,
+        "return_20_pct": -12.37,
+        "return_60_pct": -36.57,
+        "relative_strength_20_pct": -15.83,
+        "timing": 61.7,
+        "timing_confidence": "A",
+        "risk": 68.1,
+        "risk_confidence": "A",
+        "health": 58.2,
+        "health_confidence": "A",
+        "filter_components": {
+          "timing": {
+            "location": 9.1,
+            "extension": 0.1,
+            "structure": 2.0,
+            "confirmation": 0.5,
+            "immediate": -0.0
+          },
+          "risk": {
+            "downside_vol": 7.0,
+            "drawdown": 12.0,
+            "liquidity": 3.1,
+            "gaps_history": 1.2,
+            "market_sensitivity": -2.2,
+            "history": -3
+          },
+          "health": {
+            "solvency": 0.0,
+            "balance_liquidity": 9.0,
+            "cashflow": -0.8,
+            "profitability": -7.0,
+            "stability": 0,
+            "structural": 7.0
+          }
+        },
+        "filter_raw": {
+          "timing": {
+            "atr": 0.044,
+            "support20": 0.81,
+            "resistance60": 1.36,
+            "high52": 3.1,
+            "extension_atr": -1.23,
+            "pullback20_pct": -18.27,
+            "gap3_max_pct": 1.18
+          },
+          "risk": {
+            "downside_vol_pct": 37.5,
+            "max_drawdown_pct": 71.2,
+            "median_dollar_volume_60": 245052,
+            "bad_gap_p02_pct": 4.2,
+            "downside_beta": 0.56
+          },
+          "health": {
+            "cash": 46931000.0,
+            "debt": 225000.0,
+            "equity": 200021000.0,
+            "assets": 210454000.0,
+            "ebitda": -15004000.0,
+            "revenue": null,
+            "free_cash_flow": -12841000.0,
+            "prerevenue_regime": true
+          }
+        },
+        "sell_v8": {
+          "score": 48.3,
+          "reason": "THÈSE ÉCHOUÉE",
+          "ready": false,
+          "sessions": 58,
+          "entry_price": 5838.6114,
+          "entry_date": "2026-10-05",
+          "return_pct": -99.99,
+          "peak_gain_pct": 0.0,
+          "drawdown_from_peak_pct": -99.99,
+          "technical_deterioration": false,
+          "technical_rsi": 26.5,
+          "technical_macd_hist": 30.7085,
+          "held_score": 0.3,
+          "relative_strength_20_pct": -15.83,
+          "best_replacement_score": 94.0,
+          "paths": {
+            "protective": 0.0,
+            "opportunity120": 0.0,
+            "thesis_failure": 48.3
+          }
+        },
+        "sell_signal": "--",
+        "name": "Physically backed gold"
+      },
+      {
         "symbol": "SJ",
         "market": "XTSE",
         "country": "CA",
@@ -295114,119 +294884,349 @@
         "name": "Stella-Jones Inc."
       },
       {
-        "symbol": "VET",
+        "symbol": "RY",
         "market": "XTSE",
         "country": "CA",
-        "price": 14.77,
-        "rsi": 48.0,
+        "price": 262.39,
+        "rsi": 43.7,
         "delta_rsi": 0.8,
-        "rvol": 0.27,
-        "support": 13.57,
-        "support_distance_pct": 8.1,
-        "support_score": 2.0,
-        "support_strength": 66.4,
-        "macd_momentum": 19.3,
+        "rvol": 0.14,
+        "support": 254.01,
+        "support_distance_pct": 3.2,
+        "support_score": 9.0,
+        "support_strength": 79.4,
+        "macd_momentum": 44.9,
         "trend": 0.0,
-        "volatility_pct": 50.5,
-        "timing_v14": 32.1,
-        "buy_timing": 32.1,
+        "volatility_pct": 16.5,
+        "timing_v14": 50.5,
+        "buy_timing": 50.5,
         "potential_components": {
-          "relative_strength_20": 0.6,
+          "relative_strength_20": 0.0,
           "return_60": 0.0,
           "trend": 10.0,
           "rvol": 0.0,
-          "rsi": 2.7
+          "rsi": 1.8
         },
-        "potential_score": 13.3,
+        "potential_score": 11.8,
         "filters": {},
         "passed": true,
         "score": 48.3,
-        "return_20_pct": -1.25,
-        "return_60_pct": -7.9,
-        "relative_strength_20_pct": -4.7,
-        "timing": 60.0,
+        "return_20_pct": -2.33,
+        "return_60_pct": -5.68,
+        "relative_strength_20_pct": -5.79,
+        "timing": 66.3,
         "timing_confidence": "A",
-        "risk": 61.3,
+        "risk": 27.0,
         "risk_confidence": "A",
-        "health": 53.1,
-        "health_confidence": "A",
+        "health": 62.0,
+        "health_confidence": "B",
         "filter_components": {
           "timing": {
-            "location": -3.7,
-            "extension": 8.3,
-            "structure": 6.0,
-            "confirmation": -0.6,
+            "location": -0.1,
+            "extension": 6.3,
+            "structure": 10.0,
+            "confirmation": 0.1,
             "immediate": -0.0
           },
           "risk": {
-            "downside_vol": 8.0,
-            "drawdown": 6.8,
-            "liquidity": -5.8,
-            "gaps_history": 1.9,
-            "market_sensitivity": 3.4,
+            "downside_vol": -3.1,
+            "drawdown": -2.9,
+            "liquidity": -10.0,
+            "gaps_history": -1.7,
+            "market_sensitivity": -2.3,
             "history": -3
           },
           "health": {
-            "solvency": -4.0,
-            "balance_liquidity": -4.6,
+            "solvency": 0,
+            "balance_liquidity": 0,
             "cashflow": 9.0,
-            "profitability": -3.2,
-            "stability": 3.7,
-            "structural": 2.2
+            "profitability": 1.9,
+            "stability": 5.0,
+            "structural": -3.8
           }
         },
         "filter_raw": {
           "timing": {
-            "atr": 0.417,
-            "support20": 13.57,
-            "resistance60": 19.929,
-            "high52": 19.929,
-            "extension_atr": 0.04,
-            "pullback20_pct": -8.8,
-            "gap3_max_pct": 1.82
+            "atr": 3.799,
+            "support20": 253.56,
+            "resistance60": 295.49,
+            "high52": 302.65,
+            "extension_atr": -0.33,
+            "pullback20_pct": -3.6,
+            "gap3_max_pct": 0.46
           },
           "risk": {
-            "downside_vol_pct": 40.0,
-            "max_drawdown_pct": 47.6,
-            "median_dollar_volume_60": 14417227,
-            "bad_gap_p02_pct": 4.9,
-            "downside_beta": 1.69
+            "downside_vol_pct": 12.2,
+            "max_drawdown_pct": 15.2,
+            "median_dollar_volume_60": 861189093,
+            "bad_gap_p02_pct": 1.3,
+            "downside_beta": 0.54
           },
           "health": {
-            "cash": 44135000.0,
-            "debt": 1226419000.0,
-            "equity": 2068030000.0,
-            "assets": 5726637000.0,
-            "ebitda": 301858000.0,
-            "revenue": 565819000.0,
-            "free_cash_flow": 126963000.0,
+            "cash": 114574000000.0,
+            "debt": 595325000000.0,
+            "equity": 145036000000.0,
+            "assets": 2498817000000.0,
+            "ebitda": null,
+            "revenue": 18245000000.0,
+            "free_cash_flow": 34357000000.0,
             "prerevenue_regime": false
           }
         },
         "sell_v8": {
           "score": 48.3,
-          "reason": "THÈSE ÉCHOUÉE",
+          "reason": "OPPORTUNITÉ 120",
           "ready": false,
           "sessions": 58,
-          "entry_price": 18.5401,
+          "entry_price": 269.4063,
           "entry_date": "2026-10-05",
-          "return_pct": -20.34,
-          "peak_gain_pct": 7.49,
-          "drawdown_from_peak_pct": -25.89,
+          "return_pct": -2.6,
+          "peak_gain_pct": 9.68,
+          "drawdown_from_peak_pct": -11.2,
           "technical_deterioration": false,
-          "technical_rsi": 44.6,
-          "technical_macd_hist": 0.0915,
-          "held_score": 13.3,
-          "relative_strength_20_pct": -4.7,
+          "technical_rsi": 36.1,
+          "technical_macd_hist": 0.5175,
+          "held_score": 11.8,
+          "relative_strength_20_pct": -5.79,
           "best_replacement_score": 94.0,
           "paths": {
-            "protective": 35.3,
-            "opportunity120": 0.0,
+            "protective": 8.8,
+            "opportunity120": 48.3,
             "thesis_failure": 48.3
           }
         },
         "sell_signal": "--",
-        "name": "Vermilion Energy Inc"
+        "name": "Royal Bank of Canada"
+      },
+      {
+        "symbol": "ENB",
+        "market": "XTSE",
+        "country": "CA",
+        "price": 70.61,
+        "rsi": 66.1,
+        "delta_rsi": 1.2,
+        "rvol": 0.27,
+        "support": 64.91,
+        "support_distance_pct": 8.1,
+        "support_score": 2.0,
+        "support_strength": 98.5,
+        "macd_momentum": 31.9,
+        "trend": 0.0,
+        "volatility_pct": 17.9,
+        "timing_v14": 20.2,
+        "buy_timing": 20.2,
+        "potential_components": {
+          "relative_strength_20": 15.1,
+          "return_60": 11.1,
+          "trend": 10.0,
+          "rvol": 0.0,
+          "rsi": 3.2
+        },
+        "potential_score": 39.4,
+        "filters": {},
+        "passed": true,
+        "score": 48.3,
+        "return_20_pct": 6.02,
+        "return_60_pct": 8.27,
+        "relative_strength_20_pct": 2.57,
+        "timing": 34.1,
+        "timing_confidence": "A",
+        "risk": 26.0,
+        "risk_confidence": "A",
+        "health": 28.6,
+        "health_confidence": "A",
+        "filter_components": {
+          "timing": {
+            "location": -11.6,
+            "extension": -5.4,
+            "structure": 1.1,
+            "confirmation": 0,
+            "immediate": -0.0
+          },
+          "risk": {
+            "downside_vol": -3.3,
+            "drawdown": -2.3,
+            "liquidity": -10.0,
+            "gaps_history": -1.9,
+            "market_sensitivity": -3.6,
+            "history": -3
+          },
+          "health": {
+            "solvency": -13.0,
+            "balance_liquidity": -3.5,
+            "cashflow": -6.3,
+            "profitability": 0.1,
+            "stability": 0.6,
+            "structural": 0.7
+          }
+        },
+        "filter_raw": {
+          "timing": {
+            "atr": 1.093,
+            "support20": 65.55,
+            "resistance60": 70.94,
+            "high52": 78.43,
+            "extension_atr": 2.04,
+            "pullback20_pct": -0.47,
+            "gap3_max_pct": 0.66
+          },
+          "risk": {
+            "downside_vol_pct": 11.8,
+            "max_drawdown_pct": 17.3,
+            "median_dollar_volume_60": 545445120,
+            "bad_gap_p02_pct": 1.1,
+            "downside_beta": 0.28
+          },
+          "health": {
+            "cash": 4898000000.0,
+            "debt": 114283000000.0,
+            "equity": 67572000000.0,
+            "assets": 238562000000.0,
+            "ebitda": 4408000000.0,
+            "revenue": 21077000000.0,
+            "free_cash_flow": -834000000.0,
+            "prerevenue_regime": false
+          }
+        },
+        "sell_v8": {
+          "score": 48.3,
+          "reason": "OPPORTUNITÉ 120",
+          "ready": false,
+          "sessions": 58,
+          "entry_price": 73.4135,
+          "entry_date": "2026-10-05",
+          "return_pct": -3.82,
+          "peak_gain_pct": 0.0,
+          "drawdown_from_peak_pct": -3.82,
+          "technical_deterioration": false,
+          "technical_rsi": 58.1,
+          "technical_macd_hist": 0.2906,
+          "held_score": 39.4,
+          "relative_strength_20_pct": 2.57,
+          "best_replacement_score": 94.0,
+          "paths": {
+            "protective": 0.0,
+            "opportunity120": 48.3,
+            "thesis_failure": 48.3
+          }
+        },
+        "sell_signal": "--",
+        "name": "Enbridge Inc"
+      },
+      {
+        "symbol": "CNQ",
+        "market": "XTSE",
+        "country": "CA",
+        "price": 66.03,
+        "rsi": 51.9,
+        "delta_rsi": 1.2,
+        "rvol": 0.23,
+        "support": 61.74,
+        "support_distance_pct": 6.5,
+        "support_score": 2.0,
+        "support_strength": 100.0,
+        "macd_momentum": 27.7,
+        "trend": 1.0,
+        "volatility_pct": 32.4,
+        "timing_v14": 34.6,
+        "buy_timing": 34.6,
+        "potential_components": {
+          "relative_strength_20": 4.9,
+          "return_60": 3.9,
+          "trend": 16.0,
+          "rvol": 0.0,
+          "rsi": 3.6
+        },
+        "potential_score": 28.4,
+        "filters": {},
+        "passed": true,
+        "score": 48.3,
+        "return_20_pct": 0.91,
+        "return_60_pct": -0.37,
+        "relative_strength_20_pct": -2.54,
+        "timing": 61.4,
+        "timing_confidence": "A",
+        "risk": 37.4,
+        "risk_confidence": "A",
+        "health": 71.8,
+        "health_confidence": "A",
+        "filter_components": {
+          "timing": {
+            "location": -4.5,
+            "extension": 4.4,
+            "structure": 10.0,
+            "confirmation": 1.5,
+            "immediate": -0.0
+          },
+          "risk": {
+            "downside_vol": 1.4,
+            "drawdown": -0.6,
+            "liquidity": -10.0,
+            "gaps_history": 0.3,
+            "market_sensitivity": -0.7,
+            "history": -3
+          },
+          "health": {
+            "solvency": 4.6,
+            "balance_liquidity": -1.8,
+            "cashflow": 9.0,
+            "profitability": 3.8,
+            "stability": 1.7,
+            "structural": 4.5
+          }
+        },
+        "filter_raw": {
+          "timing": {
+            "atr": 1.397,
+            "support20": 61.18,
+            "resistance60": 77.829,
+            "high52": 77.829,
+            "extension_atr": 0.61,
+            "pullback20_pct": -3.62,
+            "gap3_max_pct": 1.54
+          },
+          "risk": {
+            "downside_vol_pct": 23.5,
+            "max_drawdown_pct": 23.1,
+            "median_dollar_volume_60": 961186314,
+            "bad_gap_p02_pct": 3.3,
+            "downside_beta": 0.87
+          },
+          "health": {
+            "cash": 4516000000.0,
+            "debt": 16633000000.0,
+            "equity": 46930000000.0,
+            "assets": 98745000000.0,
+            "ebitda": 6244000000.0,
+            "revenue": 15643000000.0,
+            "free_cash_flow": 5141000000.0,
+            "prerevenue_regime": false
+          }
+        },
+        "sell_v8": {
+          "score": 48.3,
+          "reason": "OPPORTUNITÉ 120",
+          "ready": false,
+          "sessions": 58,
+          "entry_price": 64.6432,
+          "entry_date": "2026-10-05",
+          "return_pct": 2.15,
+          "peak_gain_pct": 20.4,
+          "drawdown_from_peak_pct": -15.16,
+          "technical_deterioration": false,
+          "technical_rsi": 48.8,
+          "technical_macd_hist": 0.3529,
+          "held_score": 28.4,
+          "relative_strength_20_pct": -2.54,
+          "best_replacement_score": 94.0,
+          "paths": {
+            "protective": 12.4,
+            "opportunity120": 48.3,
+            "thesis_failure": 0.0
+          }
+        },
+        "sell_signal": "--",
+        "name": "Canadian Natural Resources Ltd."
       }
     ],
     "portfolio3": [],
