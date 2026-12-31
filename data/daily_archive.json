@@ -7,8 +7,8 @@
       "exit_method": "official_close",
       "risk_limit": 65,
       "count": 12,
-      "status": "selected",
-      "average_return_pct": null,
+      "status": "complete",
+      "average_return_pct": -0.949,
       "picks": [
         {
           "symbol": "RELY",
@@ -37,9 +37,9 @@
             "rvol": 10.0,
             "rsi": 4.4
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 26.56999969482422,
+          "end_price": 26.969999313354492,
+          "return_pct": 1.505
         },
         {
           "symbol": "ALC",
@@ -68,9 +68,9 @@
             "rvol": 7.9,
             "rsi": 3.4
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 36.15999984741211,
+          "end_price": 35.83000183105469,
+          "return_pct": -0.913
         },
         {
           "symbol": "TA",
@@ -99,9 +99,9 @@
             "rvol": 6.3,
             "rsi": 1.5
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 22.1299991607666,
+          "end_price": 22.06999969482422,
+          "return_pct": -0.271
         },
         {
           "symbol": "QLYS",
@@ -130,9 +130,9 @@
             "rvol": 1.6,
             "rsi": 4.1
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 258.010009765625,
+          "end_price": 250.8000030517578,
+          "return_pct": -2.794
         },
         {
           "symbol": "EXTR",
@@ -161,9 +161,9 @@
             "rvol": 2.9,
             "rsi": 1.6
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 35.380001068115234,
+          "end_price": 34.400001525878906,
+          "return_pct": -2.77
         },
         {
           "symbol": "PRL",
@@ -192,9 +192,9 @@
             "rvol": 1.4,
             "rsi": 4.5
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 30.149999618530273,
+          "end_price": 29.899999618530273,
+          "return_pct": -0.829
         },
         {
           "symbol": "FTG",
@@ -223,9 +223,9 @@
             "rvol": 0.0,
             "rsi": 3.9
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 39.689998626708984,
+          "end_price": 39.27000045776367,
+          "return_pct": -1.058
         },
         {
           "symbol": "LTV",
@@ -254,9 +254,9 @@
             "rvol": 0.0,
             "rsi": 3.8
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 0.07000000029802322,
+          "end_price": 0.07000000029802322,
+          "return_pct": 0.0
         },
         {
           "symbol": "VAC",
@@ -285,9 +285,9 @@
             "rvol": 1.7,
             "rsi": 3.4
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 125.29000091552734,
+          "end_price": 122.5250015258789,
+          "return_pct": -2.207
         },
         {
           "symbol": "DCBO",
@@ -316,9 +316,9 @@
             "rvol": 2.0,
             "rsi": 1.7
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 57.34000015258789,
+          "end_price": 56.63999938964844,
+          "return_pct": -1.221
         },
         {
           "symbol": "CVNA",
@@ -347,9 +347,9 @@
             "rvol": 5.6,
             "rsi": 4.4
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 76.93000030517578,
+          "end_price": 77.59500122070312,
+          "return_pct": 0.864
         },
         {
           "symbol": "IBM",
@@ -378,11 +378,21 @@
             "rvol": 0.0,
             "rsi": 3.4
           },
-          "start_price": null,
-          "end_price": null,
-          "return_pct": null
+          "start_price": 284.67999267578125,
+          "end_price": 279.8599853515625,
+          "return_pct": -1.693
         }
-      ]
+      ],
+      "benchmark": {
+        "method": "open_to_close_weighted_by_pick_market",
+        "tsx_composite_return_pct": -0.503,
+        "sp500_return_pct": -0.699,
+        "canada_picks": 6,
+        "usa_picks": 6,
+        "return_pct": -0.601
+      },
+      "vs_benchmark_pct": -0.348,
+      "completed_at": "2026-12-31T15:21:33-05:00"
     },
     {
       "date": "2026-12-30",
